@@ -1,0 +1,235 @@
+function stickyHeader() {
+    if ($('.mid-bar').length) {
+        var strickyScrollPos = 100;
+        if ($(window).scrollTop() > strickyScrollPos) {
+            $('.mid-bar').addClass('stricky-fixed');
+        } else if ($(this).scrollTop() <= strickyScrollPos) {
+            $('.mid-bar').removeClass('stricky-fixed');
+        }
+    };
+}
+
+jQuery(window).on('scroll', function () {
+    (function ($) {
+        stickyHeader();
+    })(jQuery);
+});
+
+if ($(".navigation").length) {
+    $(".navigation .navbar button").on("click", function () {
+        $(".navigation .menu").slideToggle();
+        $(this).toggleClass('open');
+        return false;
+    });
+    $(".navigation .ls-submenu").children("a").append(function () {
+        return '<button class="dropdown-expander"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><g  stroke-width="1"></g><g stroke-linecap="round" stroke-linejoin="round"></g><g > <path fill-rule="evenodd" clip-rule="evenodd" d="M4.29289 8.29289C4.68342 7.90237 5.31658 7.90237 5.70711 8.29289L12 14.5858L18.2929 8.29289C18.6834 7.90237 19.3166 7.90237 19.7071 8.29289C20.0976 8.68342 20.0976 9.31658 19.7071 9.70711L12.7071 16.7071C12.3166 17.0976 11.6834 17.0976 11.2929 16.7071L4.29289 9.70711C3.90237 9.31658 3.90237 8.68342 4.29289 8.29289Z" fill="currentColor"></path> </g></svg></button>';
+    });
+}
+
+if (document.documentElement.clientWidth < 1023) {
+    $(".navigation .menu .dropdown-expander").on("click", function () {
+        $(this).parent().parent().children(".ls-dropdown").slideToggle();
+        console.log($(this).parents("li"));
+        console.log($(this).parents().children(".dropdown-expander").toggleClass("rotated"));
+        return false
+    })
+    $(document).click(function (e) {
+        if (!$(e.target).closest('.navigation .navbar button').length) {
+            $('.navigation .menu').stop(true).slideUp();
+            $(".navigation .navbar button").removeClass('open');
+
+        }
+    });
+}
+
+wow = new WOW({
+    animateClass: 'animated',
+    offset: 100,
+    mobile: false
+});
+
+wow.init();
+
+
+// *******************matrix section code************************************************
+document.addEventListener("DOMContentLoaded", function() {
+            // Initialize WOW.js
+            
+
+            const counters = document.querySelectorAll('.counter');
+            
+            const animateCounter = (counter) => {
+                const target = +counter.getAttribute('data-target');
+                const duration = 2000; // 2 seconds
+                const stepTime = 20; // Update every 20ms
+                const totalSteps = duration / stepTime;
+                const increment = target / totalSteps;
+                let current = 0;
+
+                const updateCount = () => {
+                    current += increment;
+                    if (current < target) {
+                        // Check if the target has decimal places
+                        if (target % 1 !== 0) {
+                             counter.innerText = current.toFixed(1);
+                        } else {
+                             counter.innerText = Math.ceil(current).toLocaleString();
+                        }
+                        setTimeout(updateCount, stepTime);
+                    } else {
+                         counter.innerText = target.toLocaleString();
+                    }
+                };
+
+                updateCount();
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const counter = entry.target;
+                        animateCounter(counter);
+                        observer.unobserve(counter); // Animate only once
+                    }
+                });
+            }, {
+                threshold: 0.5 // Start animation when 50% of the element is visible
+            });
+
+            counters.forEach(counter => {
+                observer.observe(counter);
+            });
+        });
+  
+
+
+
+
+         // *********************************************new faq section code page********************************
+
+
+
+document.addEventListener('DOMContentLoaded', function () {
+    const customAccordions = document.querySelectorAll('.custom-accordion');
+
+    customAccordions.forEach(accordion => {
+        const questions = accordion.querySelectorAll('.custom-accordion-question');
+        
+        questions.forEach(question => {
+            question.addEventListener('click', function () {
+                const parentItem = this.closest('.custom-accordion-item');
+
+           
+                accordion.querySelectorAll('.custom-accordion-item').forEach(item => {
+                    if (item !== parentItem) {
+                        item.classList.remove('active');
+                    }
+                });
+
+                
+                parentItem.classList.toggle('active');
+            });
+        });
+    });
+});
+
+
+
+
+// **************************faq section code*********************************************
+  document.addEventListener('DOMContentLoaded', function() {
+            const leftSection = document.getElementById('leftSection');
+            const faqItems = document.querySelectorAll('.faq-item');
+            const faqQuestions = document.querySelectorAll('.faq-question');
+            
+            let openCount = 0;
+            const baseHeight = 400;
+            const expansionHeight = 80;
+             
+
+            function updateLeftSectionHeight() {
+                const newHeight = baseHeight + (openCount * expansionHeight);
+                leftSection.style.minHeight = newHeight + 'px';
+            }
+
+            faqQuestions.forEach((question, index) => {
+                question.addEventListener('click', function() {
+                    const faqItem = this.parentNode;
+                    const isActive = faqItem.classList.contains('active');
+
+                    // Close all other FAQ items first
+                    faqItems.forEach(item => {
+                        if (item !== faqItem && item.classList.contains('active')) {
+                            item.classList.remove('active');
+                            openCount--;
+                        }
+                    });
+
+                   
+                    if (isActive) {
+                        faqItem.classList.remove('active');
+                        openCount--;
+                    } else {
+                        faqItem.classList.add('active');
+                        openCount++;
+                    }
+
+                    updateLeftSectionHeight();
+                });
+            });
+
+            updateLeftSectionHeight();
+        });
+
+        // ************************swiper section code of ur partners********************************
+
+         var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 2, 
+            spaceBetween: 20,
+            loop: true, 
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            breakpoints: {
+                640: {
+                    slidesPerView: 3,
+                    spaceBetween: 20,
+                },
+                768: {
+                    slidesPerView: 4,
+                    spaceBetween: 30,
+                },
+                1024: {
+                    slidesPerView: 6,
+                    spaceBetween: 20,
+                },
+            },
+        });
+
+
+    // ******************************progress bar scroll top js*****************************
+
+      const scrollTopBtn = document.getElementById("scrollTopBtn");
+
+    // Show button when user scrolls down 200px
+    window.onscroll = function() {
+      if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+        scrollTopBtn.style.display = "block";
+      } else {
+        scrollTopBtn.style.display = "none";
+      }
+    };
+
+    // Scroll to top smoothly
+    scrollTopBtn.onclick = function() {
+      window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+      });
+    };
+
