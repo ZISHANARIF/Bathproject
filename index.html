@@ -1,296 +1,168 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Star Rating Review Form</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Meet Our Team</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <style>
-        :root {
-            --primary-color: #183783;
-            --secondary-color: #FFD700;
-            --heading-color: #1a1a1a;
-            --para-color: #666;
-            --bg1-color: #fff;
-            --bg2-color: #f8f9fa;
-            --white: #fff;
-            --light-color: #ddd;
-            --border-light: #ccc;
+        /*--------------------------------------------------------------
+        # Custom Team Section Styles
+        --------------------------------------------------------------*/
+        body {
+            font-family: 'Poppins', sans-serif;
         }
 
-        .review-wrapper {
-            width: 100%;
-            display: flex;
-            justify-content: center;
-            padding: 4rem 1rem;
-            box-sizing: border-box;
+        .team-section {
+
+            background-color: #f8f9fa;
+            padding: 80px 0;
         }
 
-        .review-card {
-            background-color: var(--bg1-color);
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
-            overflow: hidden;
-            max-width: 1000px;
-            width: 100%;
-            border-radius: 12px;
-        }
 
-        .review-card__image-section {
-            padding: 0;
-        }
+        .team-card {
 
-        .review-card__image-section img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            min-height: 550px;
-        }
-
-        .review-card__form-section {
-            padding: 40px;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .review-card__title {
-            margin: 0 0 5px 0;
-            font-size: 28px;
-            font-weight: 700;
-            color: var(--heading-color);
-        }
-
-        .review-card__subtitle {
-            color: var(--para-color);
-            font-size: 14px;
-            margin: 0 0 30px 0;
-            line-height: 1.6;
-            font-style: italic;
-        }
-
-        .review-card__input-row {
-            display: flex;
-            gap: 15px;
-            margin-bottom: 15px;
-        }
-
-        .review-card__input,
-        .review-card__textarea {
-            width: 100%;
-            padding: 12px 15px;
-            border: 1px solid var(--light-color);
-            background-color: var(--bg2-color);
-            border-radius: 8px;
-            font-size: 16px;
-            box-sizing: border-box;
-            transition: all 0.2s ease;
-        }
-
-        .review-card__input:focus,
-        .review-card__textarea:focus {
-            outline: none;
-            border-color: var(--primary-color);
-            background-color: var(--white);
-            box-shadow: 0 0 0 2px rgba(24, 55, 131, 0.2);
-        }
-
-        .review-card__textarea {
-            resize: vertical;
-            margin-bottom: 20px;
-            min-height: 100px;
-        }
-
-        .main-btn {
-            background-color: var(--primary-color);
-            color: white;
             border: none;
-            padding: 12px 30px;
             border-radius: 8px;
-            font-weight: 600;
-            cursor: pointer;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+            height: 100%;
             transition: all 0.3s ease;
         }
 
-        .main-btn:hover {
-            background-color: #122a5f;
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(24, 55, 131, 0.3);
+        .team-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
         }
 
-        /* Star Rating Styles */
-        .unique-star-rating {
-            display: flex;
-            justify-content: flex-start;
-            margin-bottom: 20px;
-            gap: 5px;
+        .team-card .card-body {
+            text-align: center;
+            padding: 30px;
         }
 
-        .unique-star {
-            position: relative;
-            width: 36px;
-            height: 36px;
-            cursor: pointer;
-            transition: transform 0.2s ease;
-            user-select: none;
-        }
-
-        .unique-star:hover {
-            transform: scale(1.15);
-        }
-
-        /* Empty star (default) */
-        .unique-star::before {
-            content: '★';
-            position: absolute;
-            top: 0;
-            left: 0;
+        .team-card .team-image {
+            aspect-ratio: 4 / 3;
             width: 100%;
-            height: 100%;
-            font-size: 36px;
-            color: var(--border-light);
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            line-height: 1;
+            height: auto;
+            object-fit: cover;
+            border: 4px solid #ffffff;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            margin-bottom: 20px;
         }
 
-        /* Half filled star */
-        .unique-star.half::after {
-            content: '★';
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 50%;
-            height: 100%;
-            font-size: 36px;
-            color: var(--secondary-color);
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: flex-start;
-            line-height: 1;
+        .team-card .team-name {
+            color: #333;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 5px;
         }
 
-        /* Full filled star */
-        .unique-star.full::before {
-            color: var(--secondary-color);
+        .team-card .team-designation {
+            color: #e11d2a;
+            font-size: 16px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 15px;
         }
 
-        @media (max-width: 991.98px) {
-            .review-card__image-section {
-                height: 300px;
-            }
-            .review-card__image-section img {
-                min-height: auto;
-            }
-            .review-card__input-row {
-                flex-direction: column;
-            }
-        }
     </style>
 </head>
-<body>
-    <section class="review-wrapper">
+
+<body class="bg-light">
+
+    <section class="team-section">
         <div class="container">
-            <div class="row review-card">
-                <div class="col-lg-6 review-card__image-section">
-                    <img src="https://plus.unsplash.com/premium_photo-1739254731973-209702f3bbd7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nzd8fHJldmlld3xlbnwwfHwwfHx8MA%3D%3D" alt="Person selecting a five-star rating">
-                </div>
 
-                <div class="col-lg-6 review-card__form-section">
-                    <h2 class="review-card__title">Write Your Review</h2>
-                    <p class="review-card__subtitle">
-                        Required fields are marked *<br>
-                        WE APPRECIATE YOUR REVIEW!
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title">Meet Our Team</h2>
+                    <p class="section-subtitle">
+                        The talented professionals behind our success.
                     </p>
-
-                    <form class="review-card__form" method="POST" onsubmit="handleSubmit(event)">
-                        <div class="review-card__input-row">
-                            <input class="review-card__input" type="text" name="name" placeholder="Your Name*" required>
-                            <input class="review-card__input" type="email" name="email" placeholder="Your Email*" required>
-                        </div>
-                        
-                        <input class="review-card__input" style="margin-bottom: 15px;" type="text" name="location" placeholder="Your Location*" required>
-
-                        <div class="unique-star-rating">
-                            <div class="unique-star" data-star="1"></div>
-                            <div class="unique-star" data-star="2"></div>
-                            <div class="unique-star" data-star="3"></div>
-                            <div class="unique-star" data-star="4"></div>
-                            <div class="unique-star" data-star="5"></div>
-                            <input type="hidden" name="rating" id="rating-value">
-                        </div>
-
-                        <textarea class="review-card__textarea" name="review" placeholder="Write a review*" rows="5" required></textarea>
-
-                        <button class="main-btn w-100" type="submit">SUBMIT REVIEW</button>
-                    </form>
                 </div>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-6 col-lg-4 col-md-6">
+                    <div class="card team-card">
+                        <div class="card-body">
+                            <img src="https://speedbath.in/wp-content/uploads/2022/03/fa63a154-131a-4ac6-a9c5-96f5bdd9e0e1-600x600.jpg"
+                                class="team-image" alt="Team Member 1">
+                            <h4 class="team-name">Jane Doe</h4>
+                            <p class="team-designation">CEO & Founder</p>
+                            <p class="team-description">
+                                A detailed description about Jane. She founded the company with a vision
+                                to revolutionize the industry through innovation and customer-centric
+                                solutions.
+                            </p>
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                                <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                                <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-4 col-md-6">
+                    <div class="card team-card">
+                        <div class="card-body">
+                            <img src="https://placehold.co/150x150/EFEFEF/AAAAAA?text=Person+2" class="team-image"
+                                alt="Team Member 2">
+                            <h4 class="team-name">John Smith</h4>
+                            <p class="team-designation">Lead Developer</p>
+                            <p class="team-description">
+                                A detailed description about John. As the head of development, he leads our
+                                engineering team, turning complex problems into elegant, efficient code.
+                            </p>
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                                <a href="#" class="social-link"><i class="bi bi-github"></i></a>
+                                <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-6 col-lg-4 col-md-6">
+                    <div class="card team-card">
+                        <div class="card-body">
+                            <img src="https://placehold.co/150x150/EFEFEF/AAAAAA?text=Person+3" class="team-image"
+                                alt="Team Member 3">
+                            <h4 class="team-name">Sarah Lee</h4>
+                            <p class="team-designation">Creative Director</p>
+                            <p class="team-description">
+                                A detailed description about Sarah. She is the creative force behind our
+                                brand, ensuring every project is visually stunning and strategically
+                                sound.
+                            </p>
+                            <div class="social-links">
+                                <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
+                                <a href="#" class="social-link"><i class="bi bi-dribbble"></i></a>
+                                <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+        crossorigin="anonymous"></script>
 
-    <script>
-        document.addEventListener('DOMContentLoaded', function () {
-            const stars = document.querySelectorAll('.unique-star');
-            const hidden = document.getElementById('rating-value');
-            let currentStarIndex = -1; // Tracks which star we're working with
-            let clickCount = 0; // Tracks clicks on the current star
-
-            function clearAllStars() {
-                stars.forEach(star => {
-                    star.classList.remove('half', 'full');
-                });
-            }
-
-            function fillStarsUpTo(index, state) {
-                clearAllStars();
-                stars.forEach((star, i) => {
-                    if (i < index) {
-                        star.classList.add('full');
-                    } else if (i === index) {
-                        star.classList.add(state);
-                    }
-                });
-            }
-
-            stars.forEach((star, index) => {
-                star.addEventListener('click', () => {
-                    // If clicking on a different star, reset
-                    if (currentStarIndex !== index) {
-                        currentStarIndex = index;
-                        clickCount = 1;
-                        fillStarsUpTo(index, 'half');
-                        hidden.value = index + 0.5;
-                    } else {
-                        // Clicking on the same star
-                        clickCount++;
-                        
-                        if (clickCount === 2) {
-                            // Second click - fill completely
-                            fillStarsUpTo(index, 'full');
-                            hidden.value = index + 1;
-                        } else if (clickCount >= 3) {
-                            // Third click - reset to half
-                            clickCount = 1;
-                            fillStarsUpTo(index, 'half');
-                            hidden.value = index + 0.5;
-                        }
-                    }
-                });
-            });
-        });
-
-        function handleSubmit(event) {
-            event.preventDefault();
-            const rating = document.getElementById('rating-value').value;
-            if (!rating) {
-                alert('Please select a rating!');
-                return;
-            }
-            alert(`Review submitted with rating: ${rating} stars`);
-            // Add your form submission logic here
-        }
-    </script>
 </body>
+
 </html>

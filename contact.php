@@ -20,9 +20,9 @@
         <!-- ===== Breadcrumb Hero (bc01) ===== -->
         <div class="img-breadcum">
             <div class="container">
-                <img src="https://media.istockphoto.com/id/578574408/photo/detail-of-machine.jpg?s=612x612&w=0&k=20&c=WMNhqlZuLdVFlEFijnFxVgdGmZ4sGlUNIJSuuEAHuTk=" loading="lazy"  decoding="async" fetchpriority="low" title="About Us" alt="About Us" />
-                <div class="sub-tt">N. T. Associates And Trading Co.</div>
-                <h1 class="tt">N. T. Associates And Trading Co.</h1>
+                <img src="https://plus.unsplash.com/premium_photo-1661923066147-4eb3cfbddfc6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nzd8fENlaWxpbmclMjBSYWluJTIwU2hvd2VyJTIwYmF0aHJvb218ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" loading="lazy"  decoding="async" fetchpriority="low" title="About Us" alt="About Us" />
+                <div class="sub-tt">Speed Bath Tech</div>
+                <h1 class="tt">Speed Bath Tech</h1>
             </div>
         </div>
         <div class="breadcum-sec">
@@ -36,153 +36,107 @@
 
 
 
-        <section class="contactpage">
+  
 
-            <div class="container">
+    <section class="contact-section-overlap">
+        <div class="container">
+            <div class="row">
 
-                <div class="contact-section-51">
+                <div class="col-lg-6">
+                    <div class="get-in-touch-wrapper">
+                        <h2 class="form-title">Get in Touch</h2>
+                        <p class="form-subtitle">Your email address will not be published. Required fields are
+                            marked *</p>
 
-                    <div class="row g-0 wow fadeInLeft" data-wow-delay=".1s">
+                        <form>
+                <div class="row">
+                  <div class="col-md-6 mb-3">
+                    <input type="text" class="form-control" placeholder="Full Name*" required>
+                  </div>
+                  <div class="col-md-6 mb-3">
+                    <input type="email" class="form-control" placeholder="Email*" required>
+                  </div>
+                </div>
+                <div class="row">
+                  <div class="col-md-6">
 
-                        <!-- Left Column: Contact Info -->
+                    <div class="phone-wrapper mb-3">
+                      <input type="hidden" name="countryCode" value="">
+                      <input type="hidden" name="countryCodeWithName" value="">
 
-                        <div class="col-lg-5 p-4 p-md-5">
+                      <input type="tel" class="form-control  telePhone" name="mobile" placeholder="Mobile Number" onkeyup="this.value=this.value.replace(/[^0-9]/g,'')" minlength="9" maxlength="13" required="" autocomplete="off">
+                    </div>
 
-                            <h2 class="section-title-51">Contact Information</h2>
-                            <p class="leadsurepara">Write to us or call us, get quick response powered by our advanced customer support team.</p>
+                  </div>
 
-                            <div class="mt-4">
+                  <div class="col-md-6 mb-3">
+                    <input type="text" class="form-control" placeholder="Location*" required>
+                  </div>
+                </div>
+                <div class="mb-3">
+                  <textarea class="form-control" rows="4" placeholder="Tell how can I help you"></textarea>
+                </div>
+                <div class="col-12 mb-3">
 
-                                <div class="contact-item d-flex flex-column flex-md-row mb-3">
-                                    <div class="contact-icon-box">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-telephone-outbound" viewBox="0 0 16 16">
-                                            <path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877zM11 .5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V1.707l-4.146 4.147a.5.5 0 0 1-.708-.708L14.293 1H11.5a.5.5 0 0 1-.5-.5" />
-                                        </svg>
-                                    </div>
-                                    <div class="contact-details-box">
-                                        <span class="detail-label">Call Us</span>
-                                        <span class="detail-value"><a href="tel:+91 7971670439" title="Call us">+91 7971670439</a></span>
-                                    </div>
-                                </div>
+                  <div class="form-group mb-0">
 
-                                <div class="contact-item d-flex flex-column flex-md-row mb-3">
-                                    <div class="contact-icon-box">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
-                                            <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z" />
-                                        </svg>
-                                    </div>
-                                    <div class="contact-details-box">
-                                        <span class="detail-label">Email Us</span>
-                                        <span class="detail-value"><a href="mailto:meidairyequipmentindia@gmail.com" title="Email us">xxx@gmail.com</a></span>
-                                    </div>
-                                </div>
+                    <div class="g-recaptcha" data-sitekey="YOUR_GOOGLE_RECAPTCHA_SITE_KEY"></div>
 
-                                <div class="contact-item d-flex flex-column flex-md-row mb-3">
-                                    <div class="contact-icon-box">
-                                        <svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" fill="currentColor" class="bi bi-geo-alt" viewBox="0 0 16 16">
-                                            <path d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10" />
-                                            <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
-                                        </svg>
-                                    </div>
-                                    <div class="contact-details-box">
-                                        <span class="detail-label">Location</span>
-                                        <span class="detail-value">Plot No. 1, Bonjha, Patel Marg, Near Tata Dharmkanta,Ghaziabad - 201001, Uttar Pradesh, India</span>
-                                    </div>
-                                </div>
+                  </div>
+                </div>
+                <button type="submit" class="main-btn w-100">Send Enquiry <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-chat-square-text" viewBox="0 0 16 16">
+                    <path d="M14 1a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1h-2.5a2 2 0 0 0-1.6.8L8 14.333 6.1 11.8a2 2 0 0 0-1.6-.8H2a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1zM2 0a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2.5a1 1 0 0 1 .8.4l1.9 2.533a1 1 0 0 0 1.6 0l1.9-2.533a1 1 0 0 1 .8-.4H14a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2z" />
+                    <path d="M3 3.5a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9a.5.5 0 0 1-.5-.5M3 6a.5.5 0 0 1 .5-.5h9a.5.5 0 0 1 0 1h-9A.5.5 0 0 1 3 6m0 2.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5" />
+                  </svg></button>
+              </form>
+                    </div>
+                </div>
 
+                <div class="col-lg-6">
+                    <div class="contact-details-wrapper">
+                        <p class="details-subtitle">[ OUR CONTACT DETAILS ]</p>
+                        <h2 class="details-title">Let's Start a Project</h2>
+                        <p class="details-text">
+                            Give us a call or drop by anytime, we endeavour to answer all enquiries within
+                            24 hours on business days. We will be happy to answer your questions.
+                        </p>
+
+                        <div class="info-block d-flex">
+                            <i class="bi bi-geo-alt-fill info-icon"></i>
+                            <div>
+                                <h5 class="info-title">Our Address:</h5>
+                                <p class="info-text">411 University St, Seattle, USA</p>
                             </div>
                         </div>
 
+                        <div class="info-block d-flex">
+                            <i class="bi bi-envelope-fill info-icon"></i>
+                            <div>
+                                <h5 class="info-title">Our Mailbox:</h5>
+                                <p class="info-text">theratio_interior@mail.com</p>
+                            </div>
+                        </div>
 
+                        <div class="info-block d-flex">
+                            <i class="bi bi-telephone-fill info-icon"></i>
+                            <div>
+                                <h5 class="info-title">Our Phone:</h5>
+                                <p class="info-text">+1 800 456 789 123</p>
+                            </div>
+                        </div>
 
-
-                        <!-- Right Column: Contact Form -->
-
-                        <div class="col-lg-7 contactrightlead p-4 p-md-5 wow fadeInRight" data-wow-delay=".1s">
-
-                            <h3 class="section-title-51">We Want To Hear <span class="colordhead">From You!</span></h3>
-                            <div id="responseMessageContactForm"></div>
-                            <form id="contact_page_form" method="post">
-
-                                <div class="row">
-
-                                    <div class="col-md-6 mb-3">
-
-                                        <input type="text" class="form-control" placeholder="Full Name" name="name">
-
-                                    </div>
-
-                                    <div class="col-md-6 mb-3">
-
-                                        <input type="email" name="email" class="form-control " placeholder="Email id">
-
-                                    </div>
-
-                                    <div class="col-md-6 mb-3">
-
-                                        <div class="phone-wrapper">
-                                            <input type="hidden" name="countryCode" value="">
-                                            <input type="hidden" name="countryCodeWithName" value="">
-
-                                            <input type="tel" class="form-control  telePhone" name="mobile" placeholder="Mobile Number" onkeyup="this.value=this.value.replace(/[^0-9]/g,'')" minlength="9" maxlength="13" required="" autocomplete="off">
-                                        </div>
-
-                                    </div>
-
-                                    <div class="col-md-6 mb-3">
-
-                                        <input type="text" name="location" class="form-control " placeholder="Your Location">
-
-                                    </div>
-
-                                    <div class="col-12 mb-3">
-
-                                        <textarea name="message" class="form-control " rows="5" placeholder="Your Message"></textarea>
-
-                                    </div>
-
-                                    <div>
-
-                                        <div class="form-group mb-0">
-
-                                            <div class="g-recaptcha" data-sitekey="6LdGwugrAAAAAMpHXE-If7TSye8nJotpZKFrxsLe"></div>
-
-                                        </div>
-
-                                    </div>
-
-                                    <div class="col-12">
-
-                                        <button name="submit_contact" type="submit" class="main-btn w-100 mt-3">Let's Connect</button>
-
-                                    </div>
-
-                                </div>
-
-                            </form>
-
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="bi bi-twitter"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-facebook"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="bi bi-instagram"></i></a>
                         </div>
 
                     </div>
-
                 </div>
 
+            </div> </div> </section>
 
-
-
-
-
-
-            </div>
-
-            <!-- Google Maps Iframe Section -->
-
-            <div class="map-container-51 mt-4">
-
-                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3500.6580520034563!2d77.4194830749582!3d28.66995568238118!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cf1f04b27ec93%3A0x99ae3789c645696!2sN.T.%20ASSOCIATES%20%26%20TRADING%20CO.!5e0!3m2!1sen!2sin!4v1761132038158!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-            </div>
-
-        </section>
 
 
 

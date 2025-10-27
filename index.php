@@ -82,7 +82,7 @@
 
           <div class="col-lg-6 order-2 order-lg-1">
             <div class="position-relative hero-about-image">
-              <img src="https://templates.thememodern.com/theratio/images/image1-aboutus.png" class="img-fluid" loading="lazy" decoding="async" fetchpriority="high" alt="A modern and clean medical clinic interior with a dental chair and equipment.">
+              <img src="https://templates.thememodern.com/theratio/images/image1-aboutus.png" class="img-fluid" loading="lazy" decoding="async" alt="A modern and clean medical clinic interior with a dental chair and equipment.">
 
 
             </div>
@@ -122,7 +122,7 @@
           <div class="col-lg-3 col-md-6 col-6">
             <a href="about.php" class="service-card">
               <div class="image-wrapper">
-                <img src="https://media.istockphoto.com/id/483861324/photo/freestanding-bath-in-modern-bathroom.jpg?s=612x612&w=0&k=20&c=08oKh8CdTDdm31xyZbdd5gFMFh1rRut8l-UZPa3nS58=" loading="lazy" decoding="async"  alt="Interior Design" class="card-image">
+                <img src="https://media.istockphoto.com/id/483861324/photo/freestanding-bath-in-modern-bathroom.jpg?s=612x612&w=0&k=20&c=08oKh8CdTDdm31xyZbdd5gFMFh1rRut8l-UZPa3nS58=" loading="lazy" decoding="async" alt="Interior Design" class="card-image">
                 <div class="image-overlay">
                 </div>
               </div>
@@ -140,7 +140,7 @@
           <div class="col-lg-3 col-md-6 col-6">
             <a href="#" class="service-card">
               <div class="image-wrapper">
-                <img src="https://media.istockphoto.com/id/1073403366/photo/luxurious-minimalist-bathroom-with-slate-black-stone-wall.jpg?s=612x612&w=0&k=20&c=NpgscoGvIlNPyq9ylUWHTaUdC3YXu4hKcT52aCUeNZE=" loading="lazy" decoding="async"  alt="Exterior Design" class="card-image">
+                <img src="https://media.istockphoto.com/id/1073403366/photo/luxurious-minimalist-bathroom-with-slate-black-stone-wall.jpg?s=612x612&w=0&k=20&c=NpgscoGvIlNPyq9ylUWHTaUdC3YXu4hKcT52aCUeNZE=" loading="lazy" decoding="async" alt="Exterior Design" class="card-image">
                 <div class="image-overlay">
                 </div>
               </div>
@@ -157,7 +157,7 @@
           <div class="col-lg-3 col-md-6 col-6">
             <a href="#" class="service-card">
               <div class="image-wrapper">
-                <img src="https://media.istockphoto.com/id/1437762451/photo/modern-bathroom-interior-with-water-heater-shower-toilet-and-mirror.jpg?s=612x612&w=0&k=20&c=HG_RA6werV-aa89M5euDCc3kbpoer0xWvBKqsONxw6g=" loading="lazy" decoding="async"  alt="Architecture" class="card-image">
+                <img src="https://media.istockphoto.com/id/1437762451/photo/modern-bathroom-interior-with-water-heater-shower-toilet-and-mirror.jpg?s=612x612&w=0&k=20&c=HG_RA6werV-aa89M5euDCc3kbpoer0xWvBKqsONxw6g=" loading="lazy" decoding="async" alt="Architecture" class="card-image">
                 <div class="image-overlay">
                 </div>
               </div>
@@ -175,7 +175,7 @@
           <div class="col-lg-3 col-md-6 col-6">
             <a href="#" class="service-card">
               <div class="image-wrapper">
-                <img src="https://media.istockphoto.com/id/1163085646/photo/image-of-modern-bathroom-with-large-rectangular-wall-hung-sink-wash-basin-and-wooden-vanity.jpg?s=612x612&w=0&k=20&c=o_MsU8-3zwEfwZ_kqzTaMMrLtKx9u8svZiCe_w6s7xc=" loading="lazy" decoding="async"  alt="Architecture" class="card-image">
+                <img src="https://media.istockphoto.com/id/1163085646/photo/image-of-modern-bathroom-with-large-rectangular-wall-hung-sink-wash-basin-and-wooden-vanity.jpg?s=612x612&w=0&k=20&c=o_MsU8-3zwEfwZ_kqzTaMMrLtKx9u8svZiCe_w6s7xc=" loading="lazy" decoding="async" alt="Architecture" class="card-image">
                 <div class="image-overlay">
                 </div>
               </div>
@@ -219,7 +219,7 @@
               </p>
               <p>
                 Upgrade your bathroom with modern and elegant bath fittings in Delhi that combine performance, quality, and design. We offer a wide range of taps, showers, faucets, and bathroom accessories crafted to make every.</p>
-             
+
             </div>
           </div>
 
@@ -289,7 +289,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/1290412269/photo/contrast-shower-with-flowing-water-stream-and-hot-steam.jpg?s=612x612&w=0&k=20&c=6n7_RngVbz5MdwWCuWaCHjkE4wO0ahOf7AWVz-mHQQA="
-                      loading="lazy" decoding="async"  alt="Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -312,7 +312,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/1282901987/photo/metal-shower-with-water-on-on-a-black-background-3d-rendering.jpg?s=612x612&w=0&k=20&c=hAOznpNt_770n1zFUUFnU4Nf1djKiQQsxg-gArQUDzU="
-                      loading="lazy" decoding="async"  alt="Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -336,7 +336,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/1400295846/photo/jets-of-clean-water-flowing-in-the-shower-cabin.jpg?s=612x612&w=0&k=20&c=NrfegYfTDWC8TzQbllUvABYo4iGWVKC171lCa4PR_Cw="
-                      loading="lazy" decoding="async"  alt="Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -360,7 +360,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/1154113224/photo/shower-turned-on-overhead-ceiling-shower-faucet-head-closeup.jpg?s=612x612&w=0&k=20&c=DDc0fTwp_nQKy902qsKwnaRPdFwUzThIe6yrSIJdmq0="
-                      loading="lazy" decoding="async"  alt="Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -390,7 +390,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/1554158551/photo/image-of-silver-stainless-steel-ceiling-shower-fittings-in-luxury-bathroom-suite-with-strong.jpg?s=612x612&w=0&k=20&c=LJR3XJSGuj6BVZc-l_Ezgd4pfsVek5LojjIZbGn1azE="
-                      loading="lazy" decoding="async"  alt="Overhead Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Overhead Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -414,7 +414,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/1368214406/photo/water-running-from-a-black-rain-shower-head.jpg?s=612x612&w=0&k=20&c=fBIC-HqnXRnAoJzKt5M9-0cxlQY5xyy9Ckep_feWFfc="
-                      loading="lazy" decoding="async"  alt="Overhead Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Overhead Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -439,7 +439,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/610875130/photo/shower-head.jpg?s=612x612&w=0&k=20&c=MmA1QrhGVVx8oetjrhyzLFcUYSc2196CLPev-Rhpr38="
-                      loading="lazy" decoding="async"  alt="Overhead Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Overhead Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -470,7 +470,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/1329702810/photo/morning-beginning-of-the-day-backlit-sunlight-bathroom-asian-chinese-female-washing-her-hand.jpg?s=612x612&w=0&k=20&c=9j8iVe5V-MkkvuT2bJut1guFqyz3_lJ9wof_G0mvSR4="
-                      loading="lazy" decoding="async"  alt="Overhead Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Overhead Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -494,7 +494,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/172199831/photo/shower-head.jpg?s=612x612&w=0&k=20&c=Fw6ZLg9vnrUNyUpuXPQj7uUCiPf4Cwp5i8t8t5MZ_pc="
-                      loading="lazy" decoding="async"  alt="Overhead Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Overhead Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -519,7 +519,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/488214902/photo/shower-head-with-running-water.jpg?s=612x612&w=0&k=20&c=lhZJw7TRNLbkz57kfI5ItZn27WT7z5pJ8qFWAI7DUU0="
-                      loading="lazy" decoding="async"  alt="Overhead Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Overhead Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -550,7 +550,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/1554158551/photo/image-of-silver-stainless-steel-ceiling-shower-fittings-in-luxury-bathroom-suite-with-strong.jpg?s=612x612&w=0&k=20&c=LJR3XJSGuj6BVZc-l_Ezgd4pfsVek5LojjIZbGn1azE="
-                      loading="lazy" decoding="async"  alt="Ceiling Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Ceiling Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -574,7 +574,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/1475031185/photo/image-of-large-chrome-power-shower-head-with-steaming-running-water-drops-flowing-from.jpg?s=612x612&w=0&k=20&c=84H4tTsEG_NFX1IavCWHN0Qnb_XBeXY8UV-r8wB7B_U="
-                      loading="lazy" decoding="async"  alt="Ceiling Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Ceiling Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -599,7 +599,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/2232182512/photo/ceiling-shower-head-providing-elegant-water-flow-in-bathroom.jpg?s=612x612&w=0&k=20&c=RGG3VXHaZt2CswEbQAqmftnQIFnfJT-WVKF4_B2zrR0="
-                      loading="lazy" decoding="async"  alt="Ceiling Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Ceiling Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -624,7 +624,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/2226286642/photo/water-flowing-from-shower-head.jpg?s=612x612&w=0&k=20&c=O09xvJp1aYlLrO3HsVvwcF4wVAEfqIuZG1ni7QaQmA0="
-                      loading="lazy" decoding="async"  alt="Ceiling Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Ceiling Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -655,7 +655,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/1174136051/photo/caucasian-girl-holding-a-shower-watering-can-jets-of-water-on-hand-background-beige-tile.jpg?s=612x612&w=0&k=20&c=eZG5VSK0WEQT0sqYj88Y2xBiWOe-yz4whri_-ImbOlE="
-                      loading="lazy" decoding="async"  alt="Ceiling Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Ceiling Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -678,7 +678,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/1130942676/photo/close-up-of-a-female-hand-checks-the-temperature-of-the-water-in-the-shower-with-a-hand-held.jpg?s=612x612&w=0&k=20&c=9wDn6838FfsBsqegEmPDcExqXDdTFBjmBYxFlgW2RVw="
-                      loading="lazy" decoding="async"  alt="Ceiling Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Ceiling Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -709,7 +709,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/1621533895/photo/close-up-image-of-water-running-from-chrome-mixer-tap-to-fill-modern-white-bath-tub.jpg?s=612x612&w=0&k=20&c=jIc0mFMntyVvAPvhDMZFthKHqLPIf3REMRLlw0x3958="
-                      loading="lazy" decoding="async"  alt="Ceiling Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Ceiling Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -733,7 +733,7 @@
                 <a href="#" class="service-card">
                   <div class="image-wrapper">
                     <img src="https://media.istockphoto.com/id/165246403/photo/running-shower-in-bath.jpg?s=612x612&w=0&k=20&c=ebh8nL1tAIg8x9oDp-vIEyCOF5LPtNLbcaub4ho9DB8="
-                      loading="lazy" decoding="async"  alt="Ceiling Shower" class="card-image">
+                      loading="lazy" decoding="async" alt="Ceiling Shower" class="card-image">
                     <div class="image-overlay"></div>
                   </div>
                   <div class="card-body">
@@ -842,57 +842,38 @@
     </section>
 
 
-    <!-- ********************************advantages SECTION CODE***************************************** -->
 
-    <section class="advantages-section leadsure">
-      <div class="container-fluid">
 
-        <div class="row justify-content-center  wow fadeInDown animated" data-wow-delay=".1s">
-          <div class="col-lg-8 text-center">
-            <p class="eyebrow-section">[ INTERIOR DESIGN ]</p>
-            <h2 class="section-title">Our Advantages in Design</h2>
-            <div class="title-separator"></div>
-          </div>
-        </div>
+    <!-- ********************************image + text section area***************** -->
 
-        <div class="row align-items-center  wow fadeInLeft animated" data-wow-delay=".1s">
 
-          <div class="col-lg-4">
-            <div class="advantage-item text-center text-lg-end mb-5">
-              <h5 class="item-number">01.</h5>
-              <div class="item-title">Apartment Design</div>
-              <p class="leadsurepara">
-                The design of apartments. individual houses is one of the most difficult tasks.
+    <section class="why-choose-us-section leadsure">
+      <div class="container">
+        <div class="row align-items-center">
+
+          <div class="col-lg-6 mb-5 mb-lg-0">
+            <div class="section-content">
+              <p class="eyebrow-section wow fadeInUp animated" data-wow-delay=".1s">» Why Choose Us</p>
+              <div class="faq-title  wow fadeInUp animated" data-wow-delay=".1s">We're Trusted & More <span class="colordhead">Professionals</span></div>
+              <p class="leadsurepara  wow fadeInLeft animated" data-wow-delay=".1s">
+                Upgrade your bathroom with modern and elegant bath fittings in Delhi that combine performance, quality, and design. We offer a wide range of taps, showers, faucets, and bathroom accessories crafted to make every corner of your bathroom stylish and functional. Whether you’re building a new home or renovating your existing space, our collection ensures comfort, durability, and a touch of luxury.
+
+                Our bath taps in Delhi are designed for smooth water flow and a flawless look. From sleek wall-mounted mixers to modern pillar taps, every piece is tested for leak-proof performance and long life. The perfect mix of design and technology makes our faucets easy to use and easy to maintain.
               </p>
-            </div>
-            <div class="advantage-item text-center text-lg-end">
-              <h5 class="item-number">02.</h5>
-              <div class="item-title">Shop Design</div>
-              <p class="leadsurepara">
-                For our customers we offer a complete «key ready» project implementation.
+
+              <p class="leadsurepara wow fadeInLeft animated" data-wow-delay=".1s">
+                Upgrade your bathroom with modern and elegant bath fittings in Delhi that combine performance, quality, and design. We offer a wide range of taps, showers, faucets, and bathroom accessories crafted to make every corner of your bathroom stylish and functional. Whether you’re building a new home or renovating your existing space, our collection ensures comfort, durability, and a touch of luxury.
+
+                Our bath taps in Delhi are designed for smooth water flow and a flawless look. From sleek wall-mounted mixers to modern pillar taps, every piece is tested for leak-proof performance and long life. The perfect mix of design and technology makes our faucets easy to use and easy to maintain.
               </p>
+
             </div>
           </div>
 
-          <div class="col-lg-4 my-5 my-lg-0">
-            <img src="https://media.istockphoto.com/id/691853632/photo/india-3d-render-planet-earth.jpg?s=612x612&w=0&k=20&c=AAr9IBnHB3j30Zj8r3V_IlAh1OlbQt8NZrJmMG6GTPU="
-              class="img-fluid advantage-image" loading="lazy" decoding="async"  alt="Spiral Staircase">
-          </div>
-
-          <div class="col-lg-4">
-            <div class="advantage-item text-center text-lg-start mb-5">
-              <h5 class="item-number">03.</h5>
-              <div class="item-title">Office Design</div>
-              <p class="leadsurepara">
-                The design of apartments. individual houses is one of the most difficult tasks.
-              </p>
-            </div>
-            <div class="advantage-item text-center text-lg-start">
-              <h5 class="item-number">04.</h5>
-              <div class="item-title">House Design</div>
-              <p class="leadsurepara">
-                For our customers we offer a complete «key ready» project implementation.
-              </p>
+          <div class="col-lg-6">
+            <div class="map-image-wrapper text-center text-lg-end  wow fadeInRight animated" data-wow-delay=".1s">
+              <img src="https://advanceabrasive.com/wp-content/uploads/2024/05/india-map.webp"
+                class="img-fluid" alt="Map of India showing service locations">
             </div>
           </div>
 
@@ -907,7 +888,7 @@
         <div class="row g-2 g-md-3 align-items-start  wow fadeInLeft animated" data-wow-delay=".1s"> <!-- Left Column (Content first now) -->
 
           <div class="col-lg-4 col-md-5 col-12">
-            <div class="scrollcard h-100"> <img src="https://media.istockphoto.com/id/157571374/photo/bathroom-shower-head-and-running-water.jpg?s=612x612&w=0&k=20&c=FWqP9wfmMM7SYO13DZL2DuxdUR5Ph3fY33xfaJlgCiU=" alt="Lorem Ipsum Image" title="Lorem Ipsum Image" class="img-fluid" loading="lazy" decoding="async" > </div>
+            <div class="scrollcard h-100"> <img src="https://media.istockphoto.com/id/157571374/photo/bathroom-shower-head-and-running-water.jpg?s=612x612&w=0&k=20&c=FWqP9wfmMM7SYO13DZL2DuxdUR5Ph3fY33xfaJlgCiU=" alt="Lorem Ipsum Image" title="Lorem Ipsum Image" class="img-fluid" loading="lazy" decoding="async"> </div>
           </div>
           <div class="col-lg-8 col-md-7 col-12">
             <div class="feature-copy h-100"> <!-- Hidden checkbox for toggle --> <input type="checkbox" id="read-more-toggle" class="read-more-toggle"> <!-- Content wrapper -->
@@ -1058,89 +1039,197 @@
       </div>
     </div>
 
-     <!-- ******************blog CONTENT SECTION CODE*********************************** -->
-<section class="latest-news-section leadsure">
-        <div class="container">
 
-            <div class="row justify-content-center">
-                <div class="col-lg-8 text-center wow fadeInUp animated" data-wow-delay=".1s">
-                    <div class="eyebrow-section">[ OUR BLOG ]</div>
-                    <h2 class="section-title">Read Our Latest News</h2>
-                    <!-- <div class="title-separator"></div> -->
-                </div>
+    <!--***************************** History slider section ************************* -->
+    <section class="history-section leadsure">
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center">
+            <div class="faq-title">HISTORY IN <span class="colordhead">WORDS</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="swiper historySlider history-timeline-swiper">
+        <div class="swiper-wrapper">
+          <!-- Slides must be in the same order as content items -->
+          <div class="swiper-slide">1980</div>
+          <div class="swiper-slide">1981</div>
+          <div class="swiper-slide">1982</div>
+          <div class="swiper-slide">1983</div>
+          <div class="swiper-slide">1984</div>
+          <div class="swiper-slide">1985</div>
+          <div class="swiper-slide">1986</div>
+        </div>
+      </div>
+
+      <!-- Triangle Connector -->
+      <div class="timeline-connector"></div>
+
+      <!-- 
+          Content Area
+          - This area is controlled by the Swiper JS.
+        -->
+      <div class="container">
+        <div class="row">
+          <div class="col-12 text-center">
+            <div class="history-content-wrapper">
+
+              <!-- Content 1 (Matches Slide 1: 1980) -->
+              <div class="history-content-item active">
+                <div class="leadsuresubheading fs-3 mb-4">Our Humble Beginnings</div>
+
+                <p class="zis3">
+                  Upgrade your bathroom with modern and elegant bath fittings in Delhi that combine performance, quality, and design. We offer a wide range of taps, showers, faucets, and bathroom accessories crafted to make every corner of your bathroom stylish and functional. Whether you’re building a new home or renovating your existing space, our collection ensures comfort, durability, and a touch of luxury.
+                </p>
+              </div>
+
+              <!-- Content 2 (Matches Slide 2: 1981) -->
+              <div class="history-content-item">
+                <div class="leadsuresubheading fs-3 mb-4">First Major Project</div>
+
+
+                <p class="zis3">
+                  Upgrade your bathroom with modern and elegant bath fittings in Delhi that combine performance, quality, and design. We offer a wide range of taps, showers, faucets, and bathroom accessories crafted to make every corner of your bathroom stylish and functional. Whether you’re building a new home or renovating your existing space, our collection ensures comfort, durability, and a touch of luxury.
+                </p>
+              </div>
+
+              <!-- Content 3 (Matches Slide 3: 1982) -->
+              <div class="history-content-item">
+                <div class="leadsuresubheading fs-3 mb-4">Got Our First Award</div>
+
+                <p class="zis3">
+                  Upgrade your bathroom with modern and elegant bath fittings in Delhi that combine performance, quality, and design. We offer a wide range of taps, showers, faucets, and bathroom accessories crafted to make every corner of your bathroom stylish and functional. Whether you’re building a new home or renovating your existing space, our collection ensures comfort, durability, and a touch of luxury.
+                </p>
+              </div>
+
+              <!-- Content 4 (Matches Slide 4: 1983) -->
+              <div class="history-content-item">
+                <div class="leadsuresubheading fs-3 mb-4">Expanded to New Offices</div>
+
+                <p class="zis3">
+                  Upgrade your bathroom with modern and elegant bath fittings in Delhi that combine performance, quality, and design. We offer a wide range of taps, showers, faucets, and bathroom accessories crafted to make every corner of your bathroom stylish and functional. Whether you’re building a new home or renovating your existing space, our collection ensures comfort, durability, and a touch of luxury.
+                </p>
+              </div>
+
+              <!-- Content 5 (Matches Slide 5: 1984) -->
+              <div class="history-content-item">
+                <div class="leadsuresubheading fs-3 mb-4">Reached 100 Employees</div>
+
+                <p class="zis3">
+                  Upgrade your bathroom with modern and elegant bath fittings in Delhi that combine performance, quality, and design. We offer a wide range of taps, showers, faucets, and bathroom accessories crafted to make every corner of your bathroom stylish and functional. Whether you’re building a new home or renovating your existing space, our collection ensures comfort, durability, and a touch of luxury.
+                </p>
+              </div>
+
+              <!-- Content 6 (Matches Slide 6: 1985) -->
+              <div class="history-content-item">
+                <div class="leadsuresubheading fs-3 mb-4">Went International</div>
+
+                <p class="zis3">
+                  Upgrade your bathroom with modern and elegant bath fittings in Delhi that combine performance, quality, and design. We offer a wide range of taps, showers, faucets, and bathroom accessories crafted to make every corner of your bathroom stylish and functional. Whether you’re building a new home or renovating your existing space, our collection ensures comfort, durability, and a touch of luxury.
+                </p>
+              </div>
+
+              <!-- Content 7 (Matches Slide 7: 1986) -->
+              <div class="history-content-item">
+                <div class="leadsuresubheading fs-3 mb-4">A New Era Begins</div>
+
+                <p class="zis3">
+                  Upgrade your bathroom with modern and elegant bath fittings in Delhi that combine performance, quality, and design. We offer a wide range of taps, showers, faucets, and bathroom accessories crafted to make every corner of your bathroom stylish and functional. Whether you’re building a new home or renovating your existing space, our collection ensures comfort, durability, and a touch of luxury.
+                </p>
+              </div>
+
             </div>
+          </div>
+        </div>
+      </div>
 
-            <div class="row g-2 g-md-4 wow fadeInRight animated" data-wow-delay=".1s">
+    </section>
 
-                <div class="col-lg-4 col-md-6 col-6">
-                    <a href="#" class="blog-card text-decoration-none">
-                        <div class="card-img-wrapper">
-                            <img src="https://media.istockphoto.com/id/1154113224/photo/shower-turned-on-overhead-ceiling-shower-faucet-head-closeup.jpg?s=612x612&w=0&k=20&c=DDc0fTwp_nQKy902qsKwnaRPdFwUzThIe6yrSIJdmq0=" 
-                                 class="card-img-top" loading="lazy" decoding="async" alt="Modern Kitchen Design">
-                            <span class="card-category-tag">Tap</span>
-                        </div>
-                        <div class="card-body">
-                            <div class="card-meta">
-                                <span>MARCH 19, 2020</span>
-                                <span class="mx-2">&bull;&bull;</span>
-                                <span>TOM BLACK</span>
-                            </div>
-                           <div class="zis1">Our bath taps in Delhi are designed for smooth water flow </div>
-                            <p class="zis2">Experience the joy of a relaxing bath with our range of showers in Delhi.
- Choose from rain showers, hand showers, and overhead showers — all designed
-  to offer a refreshing experience while conserving water.</p>
-                        </div>
-                    </a>
+
+
+    <!-- ******************blog CONTENT SECTION CODE*********************************** -->
+    <section class="latest-news-section leadsure">
+      <div class="container">
+
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center wow fadeInUp animated" data-wow-delay=".1s">
+            <div class="eyebrow-section">[ OUR BLOG ]</div>
+            <div class="section-title">Read Our Latest News</div>
+          </div>
+        </div>
+
+        <div class="row g-2 g-md-4 wow fadeInRight animated" data-wow-delay=".1s">
+
+          <div class="col-lg-4 col-md-6 col-6">
+            <a href="#" class="blog-card text-decoration-none">
+              <div class="card-img-wrapper">
+                <img src="https://media.istockphoto.com/id/1154113224/photo/shower-turned-on-overhead-ceiling-shower-faucet-head-closeup.jpg?s=612x612&w=0&k=20&c=DDc0fTwp_nQKy902qsKwnaRPdFwUzThIe6yrSIJdmq0="
+                  class="card-img-top" loading="lazy" decoding="async" alt="Modern Kitchen Design">
+                <span class="card-category-tag">Tap</span>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span>MARCH 19, 2020</span>
+                  <span class="mx-2">&bull;&bull;</span>
+                  <span>TOM BLACK</span>
                 </div>
+                <div class="zis1">Our bath taps in Delhi are designed for smooth water flow </div>
+                <p class="zis2">Experience the joy of a relaxing bath with our range of showers in Delhi.
+                  Choose from rain showers, hand showers, and overhead showers — all designed
+                  to offer a refreshing experience while conserving water.</p>
+              </div>
+            </a>
+          </div>
 
-                <div class="col-lg-4 col-md-6 col-6">
-                    <a href="#" class="blog-card text-decoration-none">
-                        <div class="card-img-wrapper">
-                            <img src="https://media.istockphoto.com/id/874955696/photo/shower-head.jpg?s=612x612&w=0&k=20&c=iiRjXXp4jXEEtKJmEwijMedYEY99IEaepkPJquGvcIg=" 
-                                 class="card-img-top" loading="lazy" decoding="async" alt="Architectural Sketch">
-                            <span class="card-category-tag">Shower</span>
-                        </div>
-                        <div class="card-body">
-                            <div class="card-meta">
-                                <span>MARCH 19, 2020</span>
-                                <span class="mx-2">&bull;&bull;</span>
-                                <span>TOM BLACK</span>
-                            </div>
-                           <div class="zis1">Our bath taps in Delhi are designed for smooth water flow </div>
-                            <p class="zis2">Experience the joy of a relaxing bath with our range of showers in Delhi.
- Choose from rain showers, hand showers, and overhead showers — all designed
-  to offer a refreshing experience while conserving water.</p>
-                        </div>
-                    </a>
+          <div class="col-lg-4 col-md-6 col-6">
+            <a href="#" class="blog-card text-decoration-none">
+              <div class="card-img-wrapper">
+                <img src="https://media.istockphoto.com/id/874955696/photo/shower-head.jpg?s=612x612&w=0&k=20&c=iiRjXXp4jXEEtKJmEwijMedYEY99IEaepkPJquGvcIg="
+                  class="card-img-top" loading="lazy" decoding="async" alt="Architectural Sketch">
+                <span class="card-category-tag">Shower</span>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span>MARCH 19, 2020</span>
+                  <span class="mx-2">&bull;&bull;</span>
+                  <span>TOM BLACK</span>
                 </div>
+                <div class="zis1">Our bath taps in Delhi are designed for smooth water flow </div>
+                <p class="zis2">Experience the joy of a relaxing bath with our range of showers in Delhi.
+                  Choose from rain showers, hand showers, and overhead showers — all designed
+                  to offer a refreshing experience while conserving water.</p>
+              </div>
+            </a>
+          </div>
 
-                <div class="col-lg-4 col-md-6 col-6">
-                    <a href="#" class="blog-card text-decoration-none">
-                        <div class="card-img-wrapper">
-                            <img src="https://media.istockphoto.com/id/636708680/photo/shower.jpg?s=612x612&w=0&k=20&c=qrZg5PoYYo5Fl4jDdt-kJ3bjplr84I-URgVqlKn0G3A=" 
-                                 class="card-img-top" loading="lazy" decoding="async" alt="Designer working at desk">
-                            <span class="card-category-tag">Rain shower</span>
-                        </div>
-                        <div class="card-body">
-                            <div class="card-meta">
-                                <span>MARCH 19, 2020</span>
-                                <span class="mx-2">&bull;&bull;</span>
-                                <span>TOM BLACK</span>
-                            </div>
-                            <div class="zis1">Our bath taps in Delhi are designed for smooth water flow </div>
-                            <p class="zis2">Experience the joy of a relaxing bath with our range of showers in Delhi.
- Choose from rain showers, hand showers, and overhead showers — all designed
-  to offer a refreshing experience while conserving water.</p>
-                        </div>
-                    </a>
+          <div class="col-lg-4 col-md-6 col-6">
+            <a href="#" class="blog-card text-decoration-none">
+              <div class="card-img-wrapper">
+                <img src="https://media.istockphoto.com/id/636708680/photo/shower.jpg?s=612x612&w=0&k=20&c=qrZg5PoYYo5Fl4jDdt-kJ3bjplr84I-URgVqlKn0G3A="
+                  class="card-img-top" loading="lazy" decoding="async" alt="Designer working at desk">
+                <span class="card-category-tag">Rain shower</span>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span>MARCH 19, 2020</span>
+                  <span class="mx-2">&bull;&bull;</span>
+                  <span>TOM BLACK</span>
                 </div>
+                <div class="zis1">Our bath taps in Delhi are designed for smooth water flow </div>
+                <p class="zis2">Experience the joy of a relaxing bath with our range of showers in Delhi.
+                  Choose from rain showers, hand showers, and overhead showers — all designed
+                  to offer a refreshing experience while conserving water.</p>
+              </div>
+            </a>
+          </div>
 
-            </div> </div> </section>
+        </div>
+      </div>
+    </section>
 
 
-
-     <!-- ***********************our partner section code****************** -->
-        <!-- *****************************our partner section code****************************************************** -->
+    <!-- *****************************our partner section code****************************************************** -->
     <div class="partners-section leadsure">
       <div class="container">
 
@@ -1176,7 +1265,7 @@
             <div class="swiper-slide">
               <img src="https://speedbath.in/wp-content/uploads/2022/03/Logo_8-1024x576-1.png" loading="lazy" decoding="async" alt="Partner Company G Logo">
             </div>
-            
+
           </div>
 
           <div class="swiper-pagination mt-4"></div>

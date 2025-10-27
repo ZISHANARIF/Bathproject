@@ -20,21 +20,21 @@
         <!-- ===== Breadcrumb Hero (bc01) ===== -->
         <div class="img-breadcum">
             <div class="container">
-                <img src="https://media.istockphoto.com/id/1370212097/photo/automation-robot-airbrush-painting-in-car-factory.jpg?s=612x612&w=0&k=20&c=McT4ujCQ19tkWZqNxojz6BsXNtJRYgUH5zy0FR8lYpI=" loading="lazy"  decoding="async" fetchpriority="low" title="About Us" alt="About Us" />
-                <div class="sub-tt">N. T. Associates And Trading Co.</div>
-                <h1 class="tt">N. T. Associates And Trading Co.</h1>
+                <img src="https://plus.unsplash.com/premium_photo-1661956103157-556678e6dafd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjV8fENlaWxpbmclMjBSYWluJTIwU2hvd2VyJTIwYmF0aHJvb218ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" loading="lazy" decoding="async" title="About Us" alt="About Us" />
+                <div class="sub-tt">Speed Bath Tech</div>
+                <h1 class="tt">Speed Bath Tech</h1>
             </div>
         </div>
         <div class="breadcum-sec">
             <div class="container">
                 <ul>
                     <li><a href="./index.php" title="Home">Home</a></li>
-                    <li>nt association</li>
+                    <li>Products</li>
                 </ul>
             </div>
         </div>
 
-        <div class="ntproducts-section leadsure">
+        <div class="speedproducts-section leadsure">
             <div class="container">
                 <div class="mb-4">
 
@@ -48,33 +48,33 @@
                 <div class="row g-2 g-md-4 justify-content-center wow fadeInUp" data-wow-delay=".2s">
 
                     <div class="col-6 col-lg-3 col-md-6">
-                        <div class="card h-100 shadow-sm border-0 ntproducts-card">
+                        <div class="card h-100 shadow-sm border-0 speedproducts-card">
                             <a href="category.php">
-                                <div class="ntproducts-img-container">
-                                    <div class="ntproducts-img-ratio">
+                                <div class="speedproducts-img-container">
+                                    <div class="speedproducts-img-ratio">
                                         <img
-                                            src="https://media.istockphoto.com/id/1640262836/photo/gasoline-generator-at-construction-site.jpg?s=612x612&w=0&k=20&c=PY3hD5DQNPhBvn73z6gzsgZZ8WAnbqgvl7sLAF1Pehk="
-                                            class="ntproducts-img-top"
-                                            alt="Product image" loading="lazy"  decoding="async" fetchpriority="low">
+                                            src="https://media.istockphoto.com/id/874955696/photo/shower-head.jpg?s=612x612&w=0&k=20&c=iiRjXXp4jXEEtKJmEwijMedYEY99IEaepkPJquGvcIg="
+                                            class="speedproducts-img-top"
+                                            alt="Product image" loading="lazy" decoding="async">
                                     </div>
                                 </div>
                             </a>
                             <div class="card-body p-2 p-sm-3 p-md-4">
-                                <a href="#" class="ntproducts-title-link">
-                                    <div class="ntproducts-title">Lorem ipsum sit amet consectetur adipiscing</div>
+                                <a href="#" class="speedproducts-title-link">
+                                    <div class="zis1">Shower</div>
                                 </a>
-                                
-                                <div class=" ntproducts-text">
+
+                                <div class="zis3">
                                     aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
                                 </div>
 
-                               
-                                
-                               <div class="mt-auto d-flex justify-content-evenly">
+
+
+                                <div class="mt-auto d-flex justify-content-evenly mt-1 mt-md-2">
 
                                     <a href="category.php" title="Read More" class="main-btn"> Read More </a>
 
-                                    <a href="#sendEnquiry" class="main-btn2" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
+                                    <a href="#sendEnquiry" class="main-btn3" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
 
                                 </div>
                             </div>
@@ -83,97 +83,33 @@
                     </div>
 
                     <div class="col-6 col-lg-3 col-md-6">
-                        <div class="card h-100 shadow-sm border-0 ntproducts-card">
-                            <a href="#">
-                                <div class="ntproducts-img-container">
-                                    <div class="ntproducts-img-ratio">
+                        <div class="card h-100 shadow-sm border-0 speedproducts-card">
+                            <a href="category.php">
+                                <div class="speedproducts-img-container">
+                                    <div class="speedproducts-img-ratio">
                                         <img
-                                            src="https://media.istockphoto.com/id/1367666185/photo/motor-removed-to-inspect-pinion-gear-tooth-and-service.jpg?s=612x612&w=0&k=20&c=ZimBDhPI-odj-_ZT2Odwv5h4NDyT9QFVDuD6zxMtBsM="
-                                            class="ntproducts-img-top"
-                                            alt="Product image" loading="lazy"  decoding="async" fetchpriority="low">
+                                            src="https://media.istockphoto.com/id/1306397649/photo/rainshower-in-the-new-shower-cabin.jpg?s=612x612&w=0&k=20&c=fUvlFc6m4hupUsgHu5JDQIAfOzXnDxsOCxYMKvKI4ak="
+                                            class="speedproducts-img-top"
+                                            alt="Product image" loading="lazy" decoding="async">
                                     </div>
                                 </div>
                             </a>
                             <div class="card-body p-2 p-sm-3 p-md-4">
-                                <a href="#" class="ntproducts-title-link">
-                                    <div class="ntproducts-title">Lorem ipsum sit amet consectetur adipiscing</div>
+                                <a href="#" class="speedproducts-title-link">
+                                    <div class="zis1">Overhead Shower</div>
                                 </a>
-                                
-                                <div class=" ntproducts-text">
+
+                                <div class="zis3">
                                     aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
                                 </div>
-                                
-                                <div class="mt-auto d-flex justify-content-evenly">
+
+
+
+                                <div class="mt-auto d-flex justify-content-evenly mt-1 mt-md-2">
 
                                     <a href="category.php" title="Read More" class="main-btn"> Read More </a>
 
-                                    <a href="#sendEnquiry" class="main-btn2" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
-
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <div class="col-6 col-lg-3 col-md-6">
-                        <div class="card h-100 shadow-sm border-0 ntproducts-card">
-                            <a href="#">
-                                <div class="ntproducts-img-container">
-                                    <div class="ntproducts-img-ratio">
-                                        <img
-                                            src="https://media.istockphoto.com/id/1164572018/photo/electric-battery-with-split.jpg?s=612x612&w=0&k=20&c=Fy4DIpiwEnQYsjH6OteAYdg3bIu0E-Gw1dh5judYJ1w="
-                                            class="ntproducts-img-top"
-                                            alt="Product image" loading="lazy"  decoding="async" fetchpriority="low">
-                                    </div>
-                                </div>
-                            </a>
-                            <div class="card-body p-2 p-sm-3 p-md-4">
-                                <a href="#" class="ntproducts-title-link">
-                                    <div class="ntproducts-title">Lorem ipsum sit amet consectetur adipiscing</div>
-                                </a>
-                                
-                                <div class=" ntproducts-text">
-                                    aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
-                                </div>
-                                
-                                <div class="mt-auto d-flex justify-content-evenly">
-
-                                    <a href="#" title="Read More" class="main-btn"> Read More </a>
-
-                                    <a href="#sendEnquiry" class="main-btn2" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
-
-                                </div>
-                            </div>
-
-                        </div>
-                    </div>
-
-                    <div class="col-6 col-lg-3 col-md-6">
-                        <div class="card h-100 shadow-sm border-0 ntproducts-card">
-                            <a href="#">
-                                <div class="ntproducts-img-container">
-                                    <div class="ntproducts-img-ratio">
-                                        <img
-                                            src="https://media.istockphoto.com/id/663849352/photo/motor-of-the-elevator.jpg?s=612x612&w=0&k=20&c=nfv75DTsGV2IFXWSp-ifqZiWoxJ3UNGSWzfQ3nlc5Ag="
-                                            class="ntproducts-img-top"
-                                            alt="Product image" loading="lazy"  decoding="async" fetchpriority="low">
-                                    </div>
-                                </div>
-                            </a>
-                            <div class="card-body p-2 p-sm-3 p-md-4">
-                                <a href="#" class="ntproducts-title-link">
-                                    <div class="ntproducts-title">Lorem ipsum sit amet consectetur adipiscing</div>
-                                </a>
-                                
-                                <div class="ntproducts-text">
-                                    aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
-                                </div>
-                                
-                                <div class="mt-auto d-flex justify-content-evenly">
-
-                                    <a href="#" title="Read More" class="main-btn"> Read More </a>
-
-                                    <a href="#sendEnquiry" class="main-btn2" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
+                                    <a href="#sendEnquiry" class="main-btn3" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
 
                                 </div>
                             </div>
@@ -183,31 +119,141 @@
 
 
                     <div class="col-6 col-lg-3 col-md-6">
-                        <div class="card h-100 shadow-sm border-0 ntproducts-card">
-                            <a href="#">
-                                <div class="ntproducts-img-container">
-                                    <div class="ntproducts-img-ratio">
+                        <div class="card h-100 shadow-sm border-0 speedproducts-card">
+                            <a href="category.php">
+                                <div class="speedproducts-img-container">
+                                    <div class="speedproducts-img-ratio">
                                         <img
-                                            src="https://media.istockphoto.com/id/1328173059/photo/electricient-use-voltmeter-to-measure-the-voltage.jpg?s=612x612&w=0&k=20&c=TxTilW-NrO9v78iiNOKWCHkECf3JNV_OkmxcEFULQj0="
-                                            class="ntproducts-img-top"
-                                            alt="Product image" loading="lazy"  decoding="async" fetchpriority="low">
+                                            src="https://media.istockphoto.com/id/1379522541/photo/water-running-from-a-black-rain-shower-head-in-a-green-luxury-bathroom.jpg?s=612x612&w=0&k=20&c=G4_CDUYiRsjvb21uTN3dXAjrpv_60lQn3ZQs_uhy4iY="
+                                            class="speedproducts-img-top"
+                                            alt="Product image" loading="lazy" decoding="async">
                                     </div>
                                 </div>
                             </a>
                             <div class="card-body p-2 p-sm-3 p-md-4">
-                                <a href="#" class="ntproducts-title-link">
-                                    <div class="ntproducts-title">Lorem ipsum sit amet consectetur adipiscing</div>
+                                <a href="#" class="speedproducts-title-link">
+                                    <div class="zis1">Rain Shower</div>
                                 </a>
-                                
-                                <div class=" ntproducts-text">
+
+                                <div class="zis3">
                                     aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
                                 </div>
-                                
-                                <div class="mt-auto d-flex justify-content-evenly">
 
-                                    <a href="#" title="Read More" class="main-btn"> Read More </a>
 
-                                    <a href="#sendEnquiry" class="main-btn2" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
+
+                                <div class="mt-auto d-flex justify-content-evenly mt-1 mt-md-2">
+
+                                    <a href="category.php" title="Read More" class="main-btn"> Read More </a>
+
+                                    <a href="#sendEnquiry" class="main-btn3" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <div class="col-6 col-lg-3 col-md-6">
+                        <div class="card h-100 shadow-sm border-0 speedproducts-card">
+                            <a href="category.php">
+                                <div class="speedproducts-img-container">
+                                    <div class="speedproducts-img-ratio">
+                                        <img
+                                            src="https://media.istockphoto.com/id/2232182752/photo/shower-head-providing-water-flow-in-soft-blue-bathroom.jpg?s=612x612&w=0&k=20&c=EXX4FxPtsl2XuuLvpjMsm-tlx9XS91LzRmu4xzmlu80="
+                                            class="speedproducts-img-top"
+                                            alt="Product image" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="card-body p-2 p-sm-3 p-md-4">
+                                <a href="#" class="speedproducts-title-link">
+                                    <div class="zis1">Ceiling Shower</div>
+                                </a>
+
+                                <div class="zis3">
+                                    aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
+                                </div>
+
+
+
+                                <div class="mt-auto d-flex justify-content-evenly mt-1 mt-md-2">
+
+                                    <a href="category.php" title="Read More" class="main-btn"> Read More </a>
+
+                                    <a href="#sendEnquiry" class="main-btn3" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <div class="col-6 col-lg-3 col-md-6">
+                        <div class="card h-100 shadow-sm border-0 speedproducts-card">
+                            <a href="category.php">
+                                <div class="speedproducts-img-container">
+                                    <div class="speedproducts-img-ratio">
+                                        <img
+                                            src="https://media.istockphoto.com/id/182062575/photo/testing-the-shower-temperature.jpg?s=612x612&w=0&k=20&c=gm81_1cHFNgzorUGGgsv_KyeshG5G4nsh4hxHZc0fCA="
+                                            class="speedproducts-img-top"
+                                            alt="Product image" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="card-body p-2 p-sm-3 p-md-4">
+                                <a href="#" class="speedproducts-title-link">
+                                    <div class="zis1">Hand Shower</div>
+                                </a>
+
+                                <div class="zis3">
+                                    aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
+                                </div>
+
+
+
+                                <div class="mt-auto d-flex justify-content-evenly mt-1 mt-md-2">
+
+                                    <a href="category.php" title="Read More" class="main-btn"> Read More </a>
+
+                                    <a href="#sendEnquiry" class="main-btn3" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+
+                    <div class="col-6 col-lg-3 col-md-6">
+                        <div class="card h-100 shadow-sm border-0 speedproducts-card">
+                            <a href="category.php">
+                                <div class="speedproducts-img-container">
+                                    <div class="speedproducts-img-ratio">
+                                        <img
+                                            src="https://media.istockphoto.com/id/2198632706/photo/modern-dark-bathroom-with-freestanding-tub-and-city-view.jpg?s=612x612&w=0&k=20&c=mb4QVIEWqpZ2n0SHiUvcPJmR0zKgi4fCbwCGyo3VSMQ="
+                                            class="speedproducts-img-top"
+                                            alt="Product image" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="card-body p-2 p-sm-3 p-md-4">
+                                <a href="#" class="speedproducts-title-link">
+                                    <div class="zis1">Health Faucet</div>
+                                </a>
+
+                                <div class="zis3">
+                                    aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
+                                </div>
+
+
+
+                                <div class="mt-auto d-flex justify-content-evenly mt-1 mt-md-2">
+
+                                    <a href="category.php" title="Read More" class="main-btn"> Read More </a>
+
+                                    <a href="#sendEnquiry" class="main-btn3" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
 
                                 </div>
                             </div>
@@ -216,65 +262,69 @@
                     </div>
 
                     <div class="col-6 col-lg-3 col-md-6">
-                        <div class="card h-100 shadow-sm border-0 ntproducts-card">
-                            <a href="#">
-                                <div class="ntproducts-img-container">
-                                    <div class="ntproducts-img-ratio">
+                        <div class="card h-100 shadow-sm border-0 speedproducts-card">
+                            <a href="category.php">
+                                <div class="speedproducts-img-container">
+                                    <div class="speedproducts-img-ratio">
                                         <img
-                                            src="https://media.istockphoto.com/id/1820048788/photo/close-up-view-of-device-with-red-and-blue-wires.jpg?s=612x612&w=0&k=20&c=T-Il3TqmJhJJ9RQBoKBfyYdbw9FjE80EqKO7oj_ec2M="
-                                            class="ntproducts-img-top"
-                                            alt="Product image" loading="lazy"  decoding="async" fetchpriority="low">
+                                            src="https://media.istockphoto.com/id/2202455267/photo/shower-head-providing-elegant-water-flow-in-luxurious-bathroom-setting.jpg?s=612x612&w=0&k=20&c=YgzyuzkSLE7WZT7fa0sOdsd1RUeWleo6vXUjXXlNBbM="
+                                            class="speedproducts-img-top"
+                                            alt="Product image" loading="lazy" decoding="async">
                                     </div>
                                 </div>
                             </a>
                             <div class="card-body p-2 p-sm-3 p-md-4">
-                                <a href="#" class="ntproducts-title-link">
-                                    <div class="ntproducts-title">Lorem ipsum sit amet consectetur adipiscing</div>
+                                <a href="#" class="speedproducts-title-link">
+                                    <div class="zis1">Premium Bathroom Shower</div>
                                 </a>
-                                
-                                <div class=" ntproducts-text">
+
+                                <div class="zis3">
                                     aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
                                 </div>
-                                
-                                <div class="mt-auto d-flex justify-content-evenly">
 
-                                    <a href="#" title="Read More" class="main-btn"> Read More </a>
 
-                                    <a href="#sendEnquiry" class="main-btn2" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
+
+                                <div class="mt-auto d-flex justify-content-evenly mt-1 mt-md-2">
+
+                                    <a href="category.php" title="Read More" class="main-btn"> Read More </a>
+
+                                    <a href="#sendEnquiry" class="main-btn3" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
 
                                 </div>
                             </div>
 
                         </div>
                     </div>
+
 
                     <div class="col-6 col-lg-3 col-md-6">
-                        <div class="card h-100 shadow-sm border-0 ntproducts-card">
-                            <a href="#">
-                                <div class="ntproducts-img-container">
-                                    <div class="ntproducts-img-ratio">
+                        <div class="card h-100 shadow-sm border-0 speedproducts-card">
+                            <a href="category.php">
+                                <div class="speedproducts-img-container">
+                                    <div class="speedproducts-img-ratio">
                                         <img
-                                            src="https://media.istockphoto.com/id/1340237415/photo/inverter-welding-machine-in-the-workshop-welding-machine-on-a-wooden-table.jpg?s=612x612&w=0&k=20&c=-nMyTEGnU50y5hvCs9Ny8HiiM3euJT9w1LwovmqPKIc="
-                                            class="ntproducts-img-top"
-                                            alt="Product image" loading="lazy"  decoding="async" fetchpriority="low">
+                                            src="https://plus.unsplash.com/premium_photo-1661923857793-f864ba32e92f?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Njl8fENlaWxpbmclMjBSYWluJTIwU2hvd2VyJTIwYmF0aHJvb218ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600"
+                                            class="speedproducts-img-top"
+                                            alt="Product image" loading="lazy" decoding="async">
                                     </div>
                                 </div>
                             </a>
                             <div class="card-body p-2 p-sm-3 p-md-4">
-                                <a href="#" class="ntproducts-title-link">
-                                    <div class="ntproducts-title">Lorem ipsum sit amet consectetur adipiscing</div>
+                                <a href="#" class="speedproducts-title-link">
+                                    <div class="zis1">Ceiling Rain Shower</div>
                                 </a>
-                                
-                                <div class=" ntproducts-text">
+
+                                <div class="zis3">
                                     aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
                                 </div>
-                                
 
-                                <div class="mt-auto d-flex justify-content-evenly">
 
-                                    <a href="#" title="Read More" class="main-btn"> Read More </a>
 
-                                    <a href="#sendEnquiry" class="main-btn2" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
+                                <div class="mt-auto d-flex justify-content-evenly mt-1 mt-md-2">
+
+                                    <a href="category.php" title="Read More" class="main-btn"> Read More </a>
+
+                                    <a href="#sendEnquiry" class="main-btn3" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
 
                                 </div>
                             </div>
@@ -282,38 +332,10 @@
                         </div>
                     </div>
 
-                    <div class="col-6 col-lg-3 col-md-6">
-                        <div class="card h-100 shadow-sm border-0 ntproducts-card">
-                            <a href="#">
-                                <div class="ntproducts-img-container">
-                                    <div class="ntproducts-img-ratio">
-                                        <img
-                                            src="https://media.istockphoto.com/id/1625527234/photo/mobile-voltage-generator-at-the-doors-of-the-shopping-pavilion-during-the-blackout.jpg?s=612x612&w=0&k=20&c=c24C7sZPL3jSm6vgaEfJDlbcWZzjldMHWggj_7NAznA="
-                                            class="ntproducts-img-top"
-                                            alt="Product image" loading="lazy"  decoding="async" fetchpriority="low">
-                                    </div>
-                                </div>
-                            </a>
-                            <div class="card-body p-2 p-sm-3 p-md-4">
-                                <a href="#" class="ntproducts-title-link">
-                                    <div class="ntproducts-title">Lorem ipsum sit amet consectetur adipiscing</div>
-                                </a>
-                                
-                                <div class=" ntproducts-text">
-                                    aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
-                                </div>
-                                
-                                <div class="mt-auto d-flex justify-content-evenly">
 
-                                    <a href="#" title="Read More" class="main-btn"> Read More </a>
 
-                                    <a href="#sendEnquiry" class="main-btn2" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
 
-                                </div>
-                            </div>
 
-                        </div>
-                    </div>
                 </div>
             </div>
         </div>

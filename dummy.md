@@ -1192,7 +1192,7 @@ min-height: calc(1.5em * 3);
         
         /* Left Container - Image and Buttons Float Left */
         .left-content-wrapper {
-            float: left;
+            float: right;
             max-width: 400px;
             width: 100%;
             margin-right: 1.5rem;

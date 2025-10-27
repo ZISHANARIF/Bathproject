@@ -20,9 +20,9 @@
         <!-- ===== Breadcrumb Hero (bc01) ===== -->
         <div class="img-breadcum">
             <div class="container">
-                <img src="https://media.istockphoto.com/id/576742428/photo/cross-section-of-engine-part.jpg?s=612x612&w=0&k=20&c=zcjx9l844dbMIGnaLgsGGAy0l0fBaOsF7zCVPHKLMt0="  loading="lazy"  decoding="async" fetchpriority="low" title="About Us" alt="About Us" />
-                <div class="sub-tt">N. T. Associates And Trading Co.</div>
-                <div class="tt">N. T. Associates And Trading Co.</div>
+                <img src="https://images.unsplash.com/photo-1721521903046-827d1ff2d97e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjB8fENlaWxpbmclMjBSYWluJTIwU2hvd2VyJTIwYmF0aHJvb218ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" loading="lazy" decoding="async" title="About Us" alt="About Us" />
+                <div class="sub-tt">Speed Bath Tech</div>
+                <div class="tt">Speed Bath Tech</div>
             </div>
         </div>
         <div class="breadcum-sec">
@@ -47,7 +47,7 @@
                                 <div class="product-image-main text-center">
 
                                     <div class="image-container">
-                                        <img src="https://media.istockphoto.com/id/538559180/photo/detail-of-hydraulic-bulldozer-piston-excavator-arm.jpg?s=612x612&w=0&k=20&c=05a8clkg8SKy0YsmwHTorJgq1PcaN-xcjiMahSyzwoU="  loading="lazy"  decoding="async" fetchpriority="low"  alt="Laboratory Research">
+                                        <img src="https://plus.unsplash.com/premium_photo-1661956103157-556678e6dafd?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjV8fENlaWxpbmclMjBSYWluJTIwU2hvd2VyJTIwYmF0aHJvb218ZW58MHx8MHx8fDA%3D&auto=format&fit=crop&q=60&w=600" loading="lazy" decoding="async" alt="Laboratory Research">
                                     </div>
                                 </div>
                             </div>
@@ -73,22 +73,32 @@
 
 
                         <div class="col-lg-12">
-                            <div class="product-description">
-                                <h1>Lorem ipsum sit amet consectetur adipiscing elitsed do eiusmod tempor incididunt </h1>
-                                <p>Lorem ipsum sit amet consectetur adipiscing elitsed do eiusmod tempor incididunt utlabore et dolore magna aliqua. Utenim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+                            <div class="product-description leadseo">
+                                <h1>Upgrade your bathroom with modern and elegant bath fittings in Delhi </h1>
+                                <p>
+                                    We offer a wide range of taps, showers, faucets, and bathroom accessories crafted to make every corner of your bathroom stylish and functional. Whether you’re building a new home or renovating your existing space, our collection ensures comfort, durability, and a touch of luxury.</p>
                                 <p>Voluptatum convallis class, arcu, aliquid porttitor, architecto felis aliquam pharetra labore magnam? Consectetuer tempora quaerat pede, eius quod, quas parturient provident Lorem ipsum sit amet consectetur adipiscing elitsed do eiusmod tempor incididunt utlabore et dolore magna aliqua.</p>
-                                <h2>Voluptatum convallis class, arcu, aliquid porttitor, architecto</h2>
+                                <h2>Experience the joy of a relaxing bath with our range of showers in Delhi.</h2>
 
-                                <p>Utenim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Voluptatum convallis class, arcu, aliquid porttitor, architecto felis aliquam pharetra gravida elementum odio, ipsum minima? Natoque eros, unde dictum sapien dictum nostrum.</p>
-                                <h3>Utenim ad minim veniam quis nostrud exercitation ullamco</h3>
-                                <p>Lorem ipsum sit amet consectetur adipiscing elitsed do eiusmod tempor incididunt utlabore et dolore magna aliqua. Utenim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat.</p>
-                                <p>Utenim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Voluptatum convallis class, arcu, aliquid porttitor, architecto felis aliquam pharetra gravida elementum odio, ipsum minima? Natoque eros, unde dictum sapien dictum nostrum.</p>
+                                <p>
+                                    Upgrade your bathroom with modern and elegant bath fittings in Delhi that combine performance, quality, and design. We offer a wide range of taps, showers, faucets, and bathroom accessories crafted to make every corner of your bathroom stylish and functional. Whether you’re building a new home or renovating your existing space, our collection ensures comfort, durability, and a touch of luxury.</p>
+                                <h3>Complete your setup with our matching bathroom accessories in Delhi</h3>
+                                <p>Our bath taps in Delhi are designed for smooth water flow and a flawless look. From sleek wall-mounted mixers to modern pillar taps, every piece is tested for leak-proof performance and long life. The perfect mix of design and technology makes our faucets easy to use and easy to maintain.</p>
+                                <p>
+                                    Experience the joy of a relaxing bath with our range of showers in Delhi.
+                                    Choose from rain showers, hand showers, and overhead showers — all designed
+                                    to offer a refreshing experience while conserving water. Each shower is built
+                                    with high-quality materials for long-term use, ensuring your bathroom feels like a spa every day.</p>
 
 
                                 <p>Utenim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Voluptatum convallis class, arcu, aliquid porttitor, architecto felis aliquam pharetra gravida elementum odio, ipsum minima? Natoque eros, unde dictum sapien dictum nostrum.</p>
 
                             </div>
                         </div>
+
+
+
+
 
                     </div>
                 </div>
@@ -98,7 +108,7 @@
 
 
 
- <!-- ***************Related products section code****************** -->
+        <!-- ***************Related products section code****************** -->
 
         <section class="section-14 leadsure">
 
@@ -124,139 +134,151 @@
                 <div class="row  g-2 g-md-4 wow fadeInLeft" data-wow-delay=".2s">
 
 
-                    <div class="col-6 col-sm-6 col-lg-3">
+                 <div class="col-6 col-lg-3 col-md-6">
+                        <div class="card h-100 shadow-sm border-0 speedproducts-card">
+                            <a href="category.php">
+                                <div class="speedproducts-img-container">
+                                    <div class="speedproducts-img-ratio">
+                                        <img
+                                            src="https://media.istockphoto.com/id/1379522541/photo/water-running-from-a-black-rain-shower-head-in-a-green-luxury-bathroom.jpg?s=612x612&w=0&k=20&c=G4_CDUYiRsjvb21uTN3dXAjrpv_60lQn3ZQs_uhy4iY="
+                                            class="speedproducts-img-top"
+                                            alt="Product image" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="card-body p-2 p-sm-3 p-md-4">
+                                <a href="#" class="speedproducts-title-link">
+                                    <div class="zis1">Rain Shower</div>
+                                </a>
 
-                        <div class="card card-14 h-100 shadow-sm">
-
-                            <div class="card-img-wrapper12">
-
-                                <img src="https://media.istockphoto.com/id/514327154/photo/detail-of-hydraulic-bulldozer-piston.jpg?s=612x612&w=0&k=20&c=-pyxXV63Y8b2yjixXrDTLQvu_8zKWBUMps0lme4TMPU="  loading="lazy"  decoding="async" fetchpriority="low"  alt="lorem ipsum" title="lorem ipsum" class="card-img-top">
-
-                            </div>
-
-                            <div class="card-body d-flex flex-column">
-
-                                <div class="catrogery-heaading">Hydrolic motor</div>
-
-                                <div class="leadsurepara zish mb-2">Lorem ipsum sit amet consectetur adipiscing elitsed do eiusmod tempor incididunt utlabore
-                                    et dolore magna aliqua. Utenim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut
+                                <div class="zis3">
+                                    aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
                                 </div>
 
-                                <div class="mt-auto d-flex justify-content-evenly">
-
-                                    <a href="#" title="Read More" class="main-btn"> Read More </a>
-
-                                    <a href="#sendEnquiry" class="main-btn2" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
-
-                                </div>
-
-                            </div>
-
-                        </div>
-
-                    </div>
 
 
-                    <div class="col-6 col-sm-6 col-lg-3">
+                                <div class="mt-auto d-flex justify-content-evenly mt-1 mt-md-2">
 
-                        <div class="card card-14 h-100 shadow-sm">
+                                    <a href="category.php" title="Read More" class="main-btn"> Read More </a>
 
-                            <div class="card-img-wrapper12">
-
-                                <img src="https://media.istockphoto.com/id/669609904/photo/hydraulic-line.jpg?s=612x612&w=0&k=20&c=rCg7-m8KXTxh4_3XOpXblP4fVhZMVMQ6pLTapk9BZ0Y="  loading="lazy"  decoding="async" fetchpriority="low" alt="lorem ipsum" title="lorem ipsum" class="card-img-top">
-
-                            </div>
-
-                            <div class="card-body d-flex flex-column">
-
-                                <div class="catrogery-heaading">Hydrolic hose pipe</div>
-
-                                <div class="leadsurepara zish mb-2">Lorem ipsum sit amet consectetur adipiscing elitsed do eiusmod tempor incididunt utlabore
-                                    et dolore magna aliqua. Utenim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut
-                                </div>
-
-                               <div class="mt-auto d-flex justify-content-evenly">
-
-                                    <a href="#" title="Read More" class="main-btn"> Read More </a>
-
-                                    <a href="#sendEnquiry" class="main-btn2" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
+                                    <a href="#sendEnquiry" class="main-btn3" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
 
                                 </div>
-
                             </div>
 
                         </div>
-
                     </div>
 
 
+                    <div class="col-6 col-lg-3 col-md-6">
+                        <div class="card h-100 shadow-sm border-0 speedproducts-card">
+                            <a href="category.php">
+                                <div class="speedproducts-img-container">
+                                    <div class="speedproducts-img-ratio">
+                                        <img
+                                            src="https://media.istockphoto.com/id/2232182752/photo/shower-head-providing-water-flow-in-soft-blue-bathroom.jpg?s=612x612&w=0&k=20&c=EXX4FxPtsl2XuuLvpjMsm-tlx9XS91LzRmu4xzmlu80="
+                                            class="speedproducts-img-top"
+                                            alt="Product image" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="card-body p-2 p-sm-3 p-md-4">
+                                <a href="#" class="speedproducts-title-link">
+                                    <div class="zis1">Ceiling Shower</div>
+                                </a>
 
-                    <div class="col-6 col-sm-6 col-lg-3">
-
-                        <div class="card card-14 h-100 shadow-sm">
-
-                            <div class="card-img-wrapper12">
-
-                                <img src="https://media.istockphoto.com/id/1245646221/photo/piston-or-actuator-of-hydraulic-and-pneumatic-machinery-technology-concept.jpg?s=612x612&w=0&k=20&c=KD4BWbfSG_X7QWlsyMOw-VuqDJQ7Xbj2fTasLcyJ5Mc="  loading="lazy"  decoding="async" fetchpriority="low" alt="lorem ipsum" title="lorem ipsum" class="card-img-top">
-
-                            </div>
-
-                            <div class="card-body d-flex flex-column">
-
-                                <div class="catrogery-heaading">Hydrolic cylinder</div>
-
-                                <div class="leadsurepara zish mb-2">Lorem ipsum sit amet consectetur adipiscing elitsed do eiusmod tempor incididunt utlabore
-                                    et dolore magna aliqua. Utenim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut
+                                <div class="zis3">
+                                    aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
                                 </div>
 
-                               <div class="mt-auto d-flex justify-content-evenly">
 
-                                    <a href="#" title="Read More" class="main-btn"> Read More </a>
 
-                                    <a href="#sendEnquiry" class="main-btn2" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
+                                <div class="mt-auto d-flex justify-content-evenly mt-1 mt-md-2">
+
+                                    <a href="category.php" title="Read More" class="main-btn"> Read More </a>
+
+                                    <a href="#sendEnquiry" class="main-btn3" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
 
                                 </div>
-
                             </div>
 
                         </div>
-
                     </div>
 
 
+                    <div class="col-6 col-lg-3 col-md-6">
+                        <div class="card h-100 shadow-sm border-0 speedproducts-card">
+                            <a href="category.php">
+                                <div class="speedproducts-img-container">
+                                    <div class="speedproducts-img-ratio">
+                                        <img
+                                            src="https://media.istockphoto.com/id/182062575/photo/testing-the-shower-temperature.jpg?s=612x612&w=0&k=20&c=gm81_1cHFNgzorUGGgsv_KyeshG5G4nsh4hxHZc0fCA="
+                                            class="speedproducts-img-top"
+                                            alt="Product image" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="card-body p-2 p-sm-3 p-md-4">
+                                <a href="#" class="speedproducts-title-link">
+                                    <div class="zis1">Hand Shower</div>
+                                </a>
 
-                    <div class="col-6 col-sm-6 col-lg-3">
-
-                        <div class="card card-14 h-100 shadow-sm">
-
-                            <div class="card-img-wrapper12">
-
-                                <img src="https://media.istockphoto.com/id/466089718/photo/machine-detail.jpg?s=612x612&w=0&k=20&c=vrvYVPqYLBxUGt0en7MIfaEvDku4xd-e_biDylt_FGk="  loading="lazy"  decoding="async" fetchpriority="low" alt="lorem ipsum" title="lorem ipsum" class="card-img-top">
-
-                            </div>
-
-                            <div class="card-body d-flex flex-column">
-
-                                <div class="catrogery-heaading">Hydrolic valve</div>
-
-                                <div class="leadsurepara zish mb-2">Lorem ipsum sit amet consectetur adipiscing elitsed do eiusmod tempor incididunt utlabore
-                                    et dolore magna aliqua. Utenim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut
+                                <div class="zis3">
+                                    aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
                                 </div>
 
-                               <div class="mt-auto d-flex justify-content-evenly">
 
-                                    <a href="#" title="Read More" class="main-btn"> Read More </a>
 
-                                    <a href="#sendEnquiry" class="main-btn2" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
+                                <div class="mt-auto d-flex justify-content-evenly mt-1 mt-md-2">
+
+                                    <a href="category.php" title="Read More" class="main-btn"> Read More </a>
+
+                                    <a href="#sendEnquiry" class="main-btn3" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
 
                                 </div>
-
                             </div>
 
                         </div>
-
                     </div>
 
+
+                    <div class="col-6 col-lg-3 col-md-6">
+                        <div class="card h-100 shadow-sm border-0 speedproducts-card">
+                            <a href="category.php">
+                                <div class="speedproducts-img-container">
+                                    <div class="speedproducts-img-ratio">
+                                        <img
+                                            src="https://media.istockphoto.com/id/2195304472/photo/in-the-bathroom-a-beautifully-designed-ceilingmounted-shower-head-serves-as-a-crucial-fixture.jpg?s=612x612&w=0&k=20&c=KqP7ihyJ7V2Woaxvd0Yzg401yTiJ_KZZW-TxFC6JBCg="
+                                            class="speedproducts-img-top"
+                                            alt="Product image" loading="lazy" decoding="async">
+                                    </div>
+                                </div>
+                            </a>
+                            <div class="card-body p-2 p-sm-3 p-md-4">
+                                <a href="#" class="speedproducts-title-link">
+                                    <div class="zis1">Hand Shower</div>
+                                </a>
+
+                                <div class="zis3">
+                                    aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur
+                                </div>
+
+
+
+                                <div class="mt-auto d-flex justify-content-evenly mt-1 mt-md-2">
+
+                                    <a href="category.php" title="Read More" class="main-btn"> Read More </a>
+
+                                    <a href="#sendEnquiry" class="main-btn3" data-bs-toggle="modal" title="Send Enquiry" data-bs-target="#sendEnquiry">Send Enquiry</a>
+
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+              
+
+                            
 
 
 
@@ -279,52 +301,7 @@
         <!-- *****************************SEO CONTENT SECTION******************************** -->
 
 
-        <!-- Right Column -->
-        <section class="section-about leadsure">
-            <div class="container">
-                <div class="row g-3 align-items-start wow fadeInUp" data-wow-delay=".1s">
-                    <div class="col-lg-12 col-12">
-                        <div class="feature-about h-100"> <input type="checkbox" id="read-more-toggle" class="read-more-toggle">
-                            <div class="seo-contentabout61">
-                                <h2>Lorem Ipsum Dolor Sit Amet</h2>
-                                <p>Lorem ipsum dolor Lorem ipsum sit amet consectetur adipiscing elitsed do eiusmod tempor incididunt utlabore
-                                    et dolore magna aliqua. Utenim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut
-                                    aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute
-                                    irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Voluptatum
-                                    convallis class, arcu, aliquid porttitor, architecto felis aliquam pharetra labore magnam? Consectetuer
-                                    tempora quaerat pede, eius quod, quas parturient provident gravida elementum odio, ipsum minima? Natoque
-                                    eros, unde dictum sapien dictum nostrum.sit amet, consectetur Ut enim ad minima veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam nisi ut aliquid ex ea commodi consequatur?</p>
-                                <h3>Key Benefits of Lorem Ipsum</h3>
-
-                                <h2>Lorem Ipsum Heading Two</h2>
-                                <p>Neque porro quisquam est qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit...</p>
-                                <p>More and more lorem ipsum is used to balance visual hierarchy in web pages and printed materials.</p>
-                                <p>Even more lorem ipsum is essential when content is not yet finalized, keeping projects on schedule.</p>
-                                <h3>Why Designers Use Lorem Ipsum</h3>
-                                <p>Lorem ipsum sit amet consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
-                                <ul>
-                                    <li>Maintains focus on design structure</li>
-                                    <li>Prevents distraction from unfinished content</li>
-                                    <li>Acts as a placeholder for client approval stages</li>
-                                </ul>
-                                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
-                                <p>Consectetuer Lorem ipsum sit amet consectetur adipiscing elitsed do eiusmod tempor incididunt utlabore
-                                    et dolore magna aliqua. Utenim ad minim veniam quis nostrud exercitation ullamco laboris nisi ut
-                                    aliquip exadipiscing elitsed do eiusmod tempor incididunt utlabore etea commodo consequat. Duis aute
-                                    irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Voluptatum
-                                    convallis class, arcu, aliquid porttitor, architecto felis aliquam pharetra labore magnam? Consectetuer
-                                    tempora quaerat pede, eius quod, quas parturient provident gravida elementum odio, ipsum minima? Natoque
-                                    eros, unde dictum sapien dictum nostrum. tempora quaerat pede, eius quod, quas parturient provident gravida elementum odio.</p>
-                                <h3>Conclusion</h3>
-                                <p>Lorem ipsum remains the industry standard for placeholder text.</p>
-                            </div><label for="read-more-toggle" class="read-more-btn2"></label>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
+      
 
 
 

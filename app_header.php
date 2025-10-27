@@ -80,9 +80,9 @@
                     <div class="menu main_header" bis_skin_checked="1">
                         <ul class="nav">
                             <li class="active"><a href="./index.php" title="Home">Home</a></li>
-                            <li><a href="#" title="About Us">About</a></li>
+                            <li><a href="about.php" title="About Us">About</a></li>
                             <li class="ls-submenu ">
-                                <a href="#" title="Our Products">Products</a>
+                                <a href="products.php" title="Our Products">Products</a>
                                 <ul class="ls-dropdown">
 
                                     <li class="ls-dropdown">
@@ -91,7 +91,7 @@
 
                                         </a>
                                        <ul class="ls-dropdown">
-                                             <li><a href="#" title="lorem ipsum">Round Shower</a></li>
+                                             <li><a href="category.php" title="lorem ipsum">Round Shower</a></li>
                                              <li><a href="#" title="lorem ipsum">Round Shower Head</a></li>
                                              <li><a href="#" title="lorem ipsum">Bathroom Shower</a></li>
                                              <li><a href="#" title="lorem ipsum">Premium Bathroom Shower</a></li>
@@ -171,8 +171,10 @@
                             <li><a href="#" title="Blog">Blog</a></li>
                             <li><a href="#" title="Faq">Faq</a></li>
                             <li><a href="#" title="Faq">Certificate</a></li>
+                            <li><a href="team.php" title="team">Team</a></li>
 
-                            <li><a href="#" title="Contact">Contact</a></li>
+
+                            <li><a href="contact.php" title="Contact">Contact</a></li>
 
 
 
