@@ -45,9 +45,9 @@
                         </div>
                     </div>
 
-                    <div class="row g-4">
+                    <div class="row g-2 g-md-4">
 
-                        <div class="col-6 col-lg-4 col-md-6">
+                        <div class="col-12 col-lg-4 col-md-6">
                             <div class="card team-card">
                                 <div class="card-body">
                                     <img src="https://speedbath.in/wp-content/uploads/2024/02/ac49d692-e38f-48e6-b735-6f470f9ded5a-768x768.jpg"
@@ -64,7 +64,7 @@
                             </div>
                         </div>
 
-                        <div class="col-6 col-lg-4 col-md-6">
+                        <div class="col-12 col-lg-4 col-md-6">
                             <div class="card team-card">
                                 <div class="card-body">
                                     <img src="https://speedbath.in/wp-content/uploads/2024/02/cd39ae8e-ec29-485a-b2d3-cc22682a6c84-768x768.jpg"
@@ -79,7 +79,7 @@
                             </div>
                         </div>
 
-                        <div class="col-6 col-lg-4 col-md-6">
+                        <div class="col-12 col-lg-4 col-md-6">
                             <div class="card team-card">
                                 <div class="card-body">
                                     <img src="https://speedbath.in/wp-content/uploads/2024/02/3dc24eaf-0c25-4374-b377-50891932de1e-768x768.jpg"
@@ -94,7 +94,7 @@
                             </div>
                         </div>
 
-                        <div class="col-6 col-lg-4 col-md-6">
+                        <div class="col-12 col-lg-4 col-md-6">
                             <div class="card team-card">
                                 <div class="card-body">
                                     <img src="https://speedbath.in/wp-content/uploads/2024/02/e988635f-536c-4b8f-99ec-6d4c22fcbc88-768x768.jpg"
@@ -110,7 +110,7 @@
                         </div>
 
 
-                        <div class="col-6 col-lg-4 col-md-6">
+                        <div class="col-12 col-lg-4 col-md-6">
                             <div class="card team-card">
                                 <div class="card-body">
                                     <img src="https://speedbath.in/wp-content/uploads/2022/03/fa63a154-131a-4ac6-a9c5-96f5bdd9e0e1-300x300.jpg"
@@ -126,7 +126,7 @@
                         </div>
 
 
-                        <div class="col-6 col-lg-4 col-md-6">
+                        <div class="col-12 col-lg-4 col-md-6">
                             <div class="card team-card">
                                 <div class="card-body">
                                     <img src="https://speedbath.in/wp-content/uploads/2022/03/2d361cb5-8f01-47b5-ab8c-ca2adff706de-600x600.jpg"

@@ -1,28 +1,30 @@
 <section class="cta-section leadsure">
-        <div class="container">
-            <div class="row align-items-center wow fadeInLeft animated" data-wow-delay=".1s">
+    <div class="container">
+        <div class="row align-items-center wow fadeInLeft animated" data-wow-delay=".1s">
 
-                <div class="col-lg-8 text-center text-lg-start mb-4 mb-lg-0">
-                    <div class="faq-title text-light">
-Experience the joy of a relaxing bath with our range of showers in Delhi.
-</div>
-                    <p class="leadsurepara text-light">
-                        Choose from rain showers, hand showers, and overhead showers — all designed
-  to offer a refreshing experience while conserving water.
-                        Call us today at <a href="tel:
+            <div class="col-lg-8 text-center text-lg-start mb-4 mb-lg-0">
+                <div class="faq-title text-light">
+                    Experience the joy of a relaxing bath with our range of showers in Delhi.
+                </div>
+                <p class="leadsurepara text-light">
+                    Choose from rain showers, hand showers, and overhead showers — all designed
+                    to offer a refreshing experience while conserving water.
+                    Call us today at <a href="tel:
 18001232575" class="colordhead">
-18001232575 </a>
-                        for your custom quote!
-                    </p>
-                </div>
+                        18001232575 </a>
+                    for your custom quote!
+                </p>
+            </div>
 
-                <div class="col-lg-4 text-center text-lg-end">
-                    <a href="#" class="main-btn3">
-                        Contact Us Now
-                    </a>
-                </div>
+            <div class="col-lg-4 text-center text-lg-end">
+                <a href="#" class="main-btn3">
+                    Contact Us Now
+                </a>
+            </div>
 
-            </div> </div> </section>
+        </div>
+    </div>
+</section>
 
 <footer class="site-footer">
 
@@ -68,7 +70,7 @@ Experience the joy of a relaxing bath with our range of showers in Delhi.
                     </div>
                 </div>
 
-                <div class="col-lg-2 col-md-6 col-12 mb-4 mb-lg-0">
+                <div class="col-lg-2 col-md-6 col-6 mb-4 mb-lg-0">
                     <div class="footer-widget widget-links">
                         <div class="leadsuresubheading text-light mb-3">Important Links</div>
                         <ul class="list-unstyled">
@@ -83,7 +85,7 @@ Experience the joy of a relaxing bath with our range of showers in Delhi.
                     </div>
                 </div>
 
-                <div class="col-lg-3 col-md-6 col-12 mb-4 mb-md-0">
+                <div class="col-lg-3 col-md-6 col-6 mb-4 mb-md-0">
                     <div class="footer-widget widget-links">
                         <div class="leadsuresubheading text-light mb-3">Latest products</div>
                         <ul class="list-unstyled">
@@ -96,7 +98,7 @@ Experience the joy of a relaxing bath with our range of showers in Delhi.
                     </div>
                 </div>
 
-                <div class="col-lg-3 col-md-6 col-12">
+                <div class="col-lg-3 col-md-6 col-6">
                     <div class="footer-widget widget-links">
                         <div class="leadsuresubheading text-light mb-3">Important Links</div>
                         <ul class="list-unstyled">
@@ -112,31 +114,31 @@ Experience the joy of a relaxing bath with our range of showers in Delhi.
 
                 <div class="">
 
-               <div class="foot08-head mt-3 mt-md-5">Popular Searches</div>
+                    <div class="foot08-head mt-3 mt-md-5">Popular Searches</div>
 
-               
-                 <ul class="foot08-popular-list">
 
-                                         <li><a href="#1" title="Dummy Item 1">Soap Dishes & Dispensers |</a></li>
-    <li><a href="#2" title="Dummy Item 2">Toothbrush Holders |</a></li>
-    <li><a href="#3" title="Dummy Item 3">Hand Showers |</a></li>
-    <li><a href="#4" title="Dummy Item 4">Ceiling-Mounted Showers |</a></li>
-    <li><a href="#5" title="Dummy Item 5">Body Jet Showers |</a></li>
-    <li><a href="#6" title="Dummy Item 6">Towel Rods & Rings |</a></li>
-    <li><a href="#7" title="Dummy Item 7">Robe Hooks |</a></li>
-    <li><a href="#8" title="Dummy Item 8">Shelves & Racks |</a></li>
-    <li><a href="#9" title="Dummy Item 9">Corner Trays |</a></li>
-    <li><a href="#10" title="Dummy Item 10">Napkin Holders |</a></li>
-    <li><a href="#11" title="Dummy Item 11">Wash Basin Mixers |</a></li>
-    <li><a href="#12" title="Dummy Item 12">Kitchen Sink Taps |</a></li>
-    <li><a href="#13" title="Dummy Item 13">Basin Waste Couplings |</a></li>
-    <li><a href="#14" title="Dummy Item 14">Designer Bath Fittings |</a></li>
-    <li><a href="#15" title="Dummy Item 15">Chrome Finish Series |</a></li>
-    <li><a href="#16" title="Dummy Item 16">Matt Black Finish Series |</a></li>
-    <li><a href="#17" title="Dummy Item 17">Rose Gold Finish Series |</a></li>
-                   
-                 </ul>
-                            </div>
+                    <ul class="foot08-popular-list">
+
+                        <li><a href="#1" title="Dummy Item 1">Soap Dishes & Dispensers |</a></li>
+                        <li><a href="#2" title="Dummy Item 2">Toothbrush Holders |</a></li>
+                        <li><a href="#3" title="Dummy Item 3">Hand Showers |</a></li>
+                        <li><a href="#4" title="Dummy Item 4">Ceiling-Mounted Showers |</a></li>
+                        <li><a href="#5" title="Dummy Item 5">Body Jet Showers |</a></li>
+                        <li><a href="#6" title="Dummy Item 6">Towel Rods & Rings |</a></li>
+                        <li><a href="#7" title="Dummy Item 7">Robe Hooks |</a></li>
+                        <li><a href="#8" title="Dummy Item 8">Shelves & Racks |</a></li>
+                        <li><a href="#9" title="Dummy Item 9">Corner Trays |</a></li>
+                        <li><a href="#10" title="Dummy Item 10">Napkin Holders |</a></li>
+                        <li><a href="#11" title="Dummy Item 11">Wash Basin Mixers |</a></li>
+                        <li><a href="#12" title="Dummy Item 12">Kitchen Sink Taps |</a></li>
+                        <li><a href="#13" title="Dummy Item 13">Basin Waste Couplings |</a></li>
+                        <li><a href="#14" title="Dummy Item 14">Designer Bath Fittings |</a></li>
+                        <li><a href="#15" title="Dummy Item 15">Chrome Finish Series |</a></li>
+                        <li><a href="#16" title="Dummy Item 16">Matt Black Finish Series |</a></li>
+                        <li><a href="#17" title="Dummy Item 17">Rose Gold Finish Series |</a></li>
+
+                    </ul>
+                </div>
             </div>
         </div>
     </div>
@@ -155,9 +157,9 @@ Experience the joy of a relaxing bath with our range of showers in Delhi.
                 <div class="col-md-6">
                     <ul
                         class="footer-bottom-links list-unstyled d-flex justify-content-center justify-content-md-end mb-0 text-light">
-                        <li class="bottom-link-item"><a href="#" class="bottom-link ">Sitemap</a></li>
-                        <li class="bottom-link-item"><a href="#" class="bottom-link">Privacy Policy</a></li>
-                        <li class="bottom-link-item"><a href="#" class="bottom-link">Market Area</a></li>
+                        <li class="bottom-link-item"><a href="siteMap.php" class="bottom-link ">Sitemap</a></li>
+                        <li class="bottom-link-item"><a href="privacy.php" class="bottom-link">Privacy Policy</a></li>
+                        <li class="bottom-link-item"><a href="marketArea.php" class="bottom-link">Market Area</a></li>
                     </ul>
                 </div>
             </div>

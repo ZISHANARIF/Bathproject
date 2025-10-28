@@ -85,7 +85,7 @@
                                 <a href="products.php" title="Our Products">Products</a>
                                 <ul class="ls-dropdown">
 
-                                    <li class="ls-dropdown">
+                                    <li class="ls-submenu">
                                         <a href="#" title="Toothbrush Holders">Shower
 
 
@@ -99,7 +99,7 @@
                                         </ul>
                                     </li>
 
-                                    <li class="ls-dropdown">
+                                    <li class="ls-submenu">
                                         <a href="#" title="lorem">Overhead Shower</a>
                                         <ul class="ls-dropdown">
                                               <li><a href="#" title="lorem ipsum">Overhead Shower</a></li>
@@ -109,7 +109,7 @@
                                         </ul>
                                     </li>
 
-                                    <li class="ls-dropdown">
+                                    <li class="ls-submenu">
                                         <a href="#" title="lorem">Rain Shower
                                         </a>
                                        <ul class="ls-dropdown">
@@ -120,7 +120,7 @@
                                         </ul>
                                     </li>
 
-                                    <li class="ls-dropdown">
+                                    <li class="ls-submenu">
                                         <a href="#" title="lorem">Ceiling Shower
                                         </a>
                                        <ul class="ls-dropdown">
@@ -137,7 +137,7 @@
                                     </li>
 
 
-                                    <li class="ls-dropdown">
+                                    <li class="ls-submenu">
                                         <a href="#" title="lorem"> Hand Shower
                                         </a>
                                        <ul class="ls-dropdown">
@@ -147,7 +147,7 @@
                                         </ul>
                                     </li>
 
-                                    <li class="ls-dropdown">
+                                    <li class="ls-submenu">
                                         <a href="#" title="lorem"> Health Faucet
 
                                         </a>
@@ -168,9 +168,9 @@
                                 </ul>
                             </li>
 
-                            <li><a href="#" title="Blog">Blog</a></li>
-                            <li><a href="#" title="Faq">Faq</a></li>
-                            <li><a href="#" title="Faq">Certificate</a></li>
+                            <li><a href="blog.php" title="Blog">Blog</a></li>
+                            <li><a href="faq.php" title="Faq">Faq</a></li>
+                            <li><a href="certificate.php" title="Faq">Certificate</a></li>
                             <li><a href="team.php" title="team">Team</a></li>
 
 

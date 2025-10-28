@@ -17,12 +17,12 @@
 
     <main>
 
-      
+
         <div class="img-breadcum">
             <div class="container">
-                <img src="https://media.istockphoto.com/id/890760258/photo/washing-machine-packing-line.jpg?s=612x612&w=0&k=20&c=AOAySml5GHT8Bs5PWvqJi_6oI5YBL2PCREoJ-xz_Fu0=" loading="lazy"  decoding="async" fetchpriority="low" title="About Us" alt="About Us" />
-                <div class="sub-tt">N. T. Associates And Trading Co</div>
-                <h1 class="tt">N. T. Associates And Trading Co</h1>
+                <img src="https://media.istockphoto.com/id/2184460094/photo/a-modern-elegant-bathroom-features-a-minimalist-wooden-cabinet-a-rain-shower-and-decor.jpg?s=612x612&w=0&k=20&c=zIRekSGzSIIOsU5syu3Q7QHM1itZPzaHyaY1hW4YZzQ=" loading="lazy" decoding="async" fetchpriority="high" title="About Us" alt="About Us" />
+                <div class="sub-tt">Speed Bath Tech</div>
+                <h1 class="tt">Speed Bath Tech</h1>
             </div>
         </div>
         <div class="breadcum-sec">
@@ -40,102 +40,91 @@
                 <h2 class="sitempheading">Sitemap </h2>
                 <ul class="sitemapcon">
 
-                    <li><a href="https://www.leadsure.co.in/mei" title="Home">Home</a></li>
-                    <li><a href="https://www.leadsure.co.in/mei/about.php" title="About Us">About Us</a></li>
+                    <li><a href="index.php" title="Home">Home</a></li>
+                    <li><a href="" title="About Us">About Us</a></li>
 
 
 
                     <li class="sitemapcat"><a href="jacascript:void();" title="Products">Products</a>
 
                         <ul class="sitemapsubcat">
-
-                            <li class="sitemapcat"><a href="#" title="lorem ipsum">Hydraulic power pack</a>
-                             
+                            <li class="sitemapcat">
+                                <a class="sitemapcat"><a href="#" title="lorem ipsum">Shower</a>
+                                <ul class="sitemapsubcat">
+                                    <li><a href="category.php" title="lorem ipsum">Round Shower</a></li>
+                                    <li><a href="#" title="lorem ipsum">Round Shower Head</a></li>
+                                    <li><a href="#" title="lorem ipsum">Bathroom Shower</a></li>
+                                    <li><a href="#" title="lorem ipsum">Premium Bathroom Shower</a></li>
+                                </ul>
                             </li>
 
-                           
 
-                           <li class="sitemapcat">
-                                        <a href="#" title="Wedge Anchors">Hydraulic Oil cooler heat exchanger</a>
-                                        <!-- <ul class="sitemapsubcat">
-                                            <li><a href="#" title="lorem ipsum">lorem</a></li>
-                                        </ul> -->
-                                    </li>
 
-                             <li class="sitemapcat">
-                                        <a href="#" title="Sleeve Anchors">Hydraulic variable vane pump
-                                        </a>
-                                        <!-- <ul class="sitemapsubcat">
-                                            <li><a href="#" title="lorem ipsum">lorem</a></li>
-                                        </ul> -->
+                                <li class="sitemapcat">
+                                <a class="sitemapcat"><a href="#" title="lorem ipsum">Overhead Shower</a>
+                                <ul class="sitemapsubcat">
+                                    <li><a href="#" title="lorem ipsum">Overhead Shower</a></li>
+                                             <li><a href="#" title="lorem ipsum">Shower Head</a></li>
+                                             <li><a href="#" title="lorem ipsum">Premium Overhead Shower</a></li>
+                                </ul>
+                            </li>
+                                <li class="sitemapcat">
+                                <a class="sitemapcat"><a href="#" title="lorem ipsum">Rain Shower</a>
+                                <ul class="sitemapsubcat">
+                                   <li><a href="#" title="lorem ipsum">Rain Shower Head</a></li>
+                                             <li><a href="#" title="lorem ipsum">Rain shower bathroom</a></li>
+                                             <li><a href="#" title="lorem ipsum">Wall Mounted Rain Shower Head</a></li>
+
+                                </ul>
                             </li>
 
-                            
 
-                           <li class="sitemapcat">
-                                        <a href="#" title="Bullet Fasteners">Hydraulic motor
-                                        </a>
-                                       <!-- <ul class="sitemapsubcat">
-                                            <li><a href="#" title="lorem ipsum">lorem</a></li>
-                                        </ul> -->
-                                    </li>
+                               <li class="sitemapcat">
+                                <a class="sitemapcat"><a href="#" title="lorem ipsum">Ceiling Shower</a>
+                                <ul class="sitemapsubcat">
+                                 <li><a href="#" title="lorem ipsum">Ceiling Shower Head</a></li>
+                                              <li><a href="#" title="lorem ipsum">Ceiling Shower Bathroom</a></li>
+                                             <li><a href="#" title="lorem ipsum">Bathroom Ceiling Shower</a></li>
+                                             <li><a href="#" title="lorem ipsum">Ceiling Rain Shower</a></li>
+                                             <li><a href="#" title="lorem ipsum">Ceiling Mounted Shower</a></li>
+                                             <li><a href="#" title="lorem ipsum">Ceiling Rain Shower Head</a></li>
+                                             <li><a href="#" title="lorem ipsum">Roof Shower</a></li>
+                                </ul>
+                            </li>
 
+                                <li class="sitemapcat">
+                                <a class="sitemapcat"><a href="#" title="lorem ipsum">Hand Shower</a>
+                                <ul class="sitemapsubcat">
+                                     <li><a href="#" title="lorem ipsum">Hand Held Shower</a></li>
+                                             <li><a href="#" title="lorem ipsum">Hand Held Shower Head</a></li>
+                                </ul>
+                            </li>
 
-                                    <li class="sitemapcat">
-                                        <a href="#" title="Nylon Frame Fixing Anchors">Hydraulic radial piston pump
-                                        </a>
-                                        <!-- <ul class="sitemapsubcat">
-                                            <li><a href="#" title="lorem ipsum">lorem</a></li>
-                                        </ul> -->
-                                    </li>
+                                <li class="sitemapcat">
+                                <a class="sitemapcat"><a href="#" title="lorem ipsum"> Health Faucet</a>
+                                <ul class="sitemapsubcat">
+                                    <li><a href="#" title="lorem ipsum">Brass Health Faucet</a></li>
+                                             <li><a href="#" title="lorem ipsum">Premium Health Faucet</a></li>
+                                             <li><a href="#" title="lorem ipsum">Health Faucet Gun</a></li>
+                                             <li><a href="#" title="lorem ipsum">Bathroom Faucet</a></li>
 
-                                    <li class="sitemapcat">
-                                        <a href="#" title="Anchor Rods">Hydraulic manifold block
-                                        </a>
-                                        <!-- <ul class="sitemapsubcat">
-                                            <li><a href="#" title="lorem ipsum">lorem</a></li>
-                                        </ul> -->
-                                    </li>
+                                </ul>
+                            </li>
 
-                                    <li class="sitemapcat">
-                                        <a href="#" title="Concrete Screws">Hydraulic cylinder
-                                        </a>
-                                       <!-- <ul class="sitemapsubcat">
-                                            <li><a href="#" title="lorem ipsum">lorem</a></li>
-                                        </ul> -->
-                                    </li>
+                              
 
-                                    <li class="sitemapcat">
-                                        <a href="#" title="Stone Cladding Clamps">Hydraulic hose pipe
-                                        </a>
-                                      <!-- <ul class="sitemapsubcat">
-                                            <li><a href="#" title="lorem ipsum">lorem</a></li>
-                                        </ul> -->
-                                    </li>
-
-                                    <li class="sitemapcat">
-                                        <a href="#" title="Bolts / Screws (Various Types)">Hydraulic modular valve
-                                        </a>
-                                       <!-- <ul class="sitemapsubcat">
-                                            <li><a href="#" title="lorem ipsum">lorem</a></li>
-                                        </ul> -->
-                                    </li>
-
-                                    <li class="sitemapcat">
-                                        <a href="#" title="Forging / Fastener Components (Automobiles)">Hydraulic directional control solenoid valve
-                                        </a>
-                                       <!-- <ul class="sitemapsubcat">
-                                            <li><a href="#" title="lorem ipsum">lorem</a></li>
-                                        </ul> -->
-                                    </li>
+                                
 
                         </ul>
 
                     </li>
 
                     <li><a href="blog.php" title="Blogs">Blogs</a></li>
-                    <li><a href="faq.php" title="Faq">Faq</a></li>
+                    <li><a href="blog.php" title="Blogs">Faq</a></li>
+
                     <li><a href="certificate.php" title="product">Certificate</a></li>
+                    <li><a href="team.php" title="team">Team</a></li>
+
                     <li><a href="contact.php" title="Contact Us">Contact Us</a></li>
 
 

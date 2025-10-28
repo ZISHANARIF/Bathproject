@@ -2513,10 +2513,6 @@ min-height: calc(1.5em * 3);
 
 
 /* *****************************siteMap Section code**************************** */
-
-/* ============================
-   Sitemap Section Styling
-============================ */
 .sitemap-section {
     
     background: var(--bg2-color);

@@ -20,9 +20,9 @@
         <!-- ===== Breadcrumb Hero (bc01) ===== -->
         <div class="img-breadcum">
             <div class="container">
-                <img src="https://media.istockphoto.com/id/890760258/photo/washing-machine-packing-line.jpg?s=612x612&w=0&k=20&c=AOAySml5GHT8Bs5PWvqJi_6oI5YBL2PCREoJ-xz_Fu0=" title="About Us" alt="About Us" />
-                <h1 class="sub-tt">N. T. Associates And Trading Co.</h1>
-                <h2 class="tt">N. T. Associates And Trading Co.</h2>
+                <img src="https://media.istockphoto.com/id/1365089167/photo/water-is-pouring-from-the-shower-head-into-the-shower-room.jpg?s=612x612&w=0&k=20&c=uv_f98kU5XMDJdHDUiU58xQDu6DIeeLKdGF4ys97CE0=" title="About Us" alt="About Us" />
+                <h1 class="sub-tt">Speed Bath Tech</h1>
+                <h2 class="tt">Speed Bath Tech</h2>
             </div>
         </div>
         <div class="breadcum-sec">
@@ -42,15 +42,15 @@
 
                 <nav class="mb-5 ">
                     <div class=" nav nav-tabs faq-nav-tabs wow fadeInLeft" data-wow-delay=".2s" id="faqTab" role="tablist ">
-                        <button class="nav-link active" id="nav-content-marketing-tab" data-bs-toggle="tab" data-bs-target="#nav-content-marketing" type="button" role="tab" aria-controls="nav-content-marketing" aria-selected="true">dummy</button>
-                        <button class="nav-link" id="nav-faq1" data-bs-toggle="tab" data-bs-target="#navfaqbody1" type="button" role="tab" aria-controls="navfaqbody1" aria-selected="false">dummy</button>
-                        <button class="nav-link" id="nav-faq2" data-bs-toggle="tab" data-bs-target="#navfaqbody2" type="button" role="tab" aria-controls="navfaqbody2" aria-selected="false">dummy</button>
-                        <button class="nav-link" id="nav-faq3" data-bs-toggle="tab" data-bs-target="#navfaqbody3" type="button" role="tab" aria-controls="navfaqbody3" aria-selected="false">dummy</button>
-                        <button class="nav-link" id="nav-faq4" data-bs-toggle="tab" data-bs-target="#navfaqbody4" type="button" role="tab" aria-controls="navfaqbody4" aria-selected="false">dummy</button>
-                        <button class="nav-link" id="nav-faq5" data-bs-toggle="tab" data-bs-target="#navfaqbody5" type="button" role="tab" aria-controls="navfaqbody5" aria-selected="false">dummy</button>
-                        <button class="nav-link" id="nav-faq6" data-bs-toggle="tab" data-bs-target="#navfaqbody6" type="button" role="tab" aria-controls="navfaqbody6" aria-selected="false">dummy</button>
-                        <button class="nav-link" id="nav-faq7" data-bs-toggle="tab" data-bs-target="#navfaqbody7" type="button" role="tab" aria-controls="navfaqbody7" aria-selected="false">dummy</button>
-                        <button class="nav-link" id="nav-faq8" data-bs-toggle="tab" data-bs-target="#navfaqbody8" type="button" role="tab" aria-controls="navfaqbody8" aria-selected="false">dummy</button>
+                        <button class="nav-link active" id="nav-content-marketing-tab" data-bs-toggle="tab" data-bs-target="#nav-content-marketing" type="button" role="tab" aria-controls="nav-content-marketing" aria-selected="true">dum</button>
+                        <button class="nav-link" id="nav-faq1" data-bs-toggle="tab" data-bs-target="#navfaqbody1" type="button" role="tab" aria-controls="navfaqbody1" aria-selected="false">Shower</button>
+                        <button class="nav-link" id="nav-faq2" data-bs-toggle="tab" data-bs-target="#navfaqbody2" type="button" role="tab" aria-controls="navfaqbody2" aria-selected="false">Foot Shower</button>
+                        <button class="nav-link" id="nav-faq3" data-bs-toggle="tab" data-bs-target="#navfaqbody3" type="button" role="tab" aria-controls="navfaqbody3" aria-selected="false">Shower</button>
+                        <button class="nav-link" id="nav-faq4" data-bs-toggle="tab" data-bs-target="#navfaqbody4" type="button" role="tab" aria-controls="navfaqbody4" aria-selected="false">roof Shower</button>
+                        <button class="nav-link" id="nav-faq5" data-bs-toggle="tab" data-bs-target="#navfaqbody5" type="button" role="tab" aria-controls="navfaqbody5" aria-selected="false">Shower</button>
+                        <button class="nav-link" id="nav-faq6" data-bs-toggle="tab" data-bs-target="#navfaqbody6" type="button" role="tab" aria-controls="navfaqbody6" aria-selected="false">fresh Shower</button>
+                        <button class="nav-link" id="nav-faq7" data-bs-toggle="tab" data-bs-target="#navfaqbody7" type="button" role="tab" aria-controls="navfaqbody7" aria-selected="false"> Shower</button>
+                        <button class="nav-link" id="nav-faq8" data-bs-toggle="tab" data-bs-target="#navfaqbody8" type="button" role="tab" aria-controls="navfaqbody8" aria-selected="false">lor</button>
                         
                     </div>
                 </nav>

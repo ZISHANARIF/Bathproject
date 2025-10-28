@@ -774,7 +774,7 @@
 
         <div class="row  wow fadeInRight animated" data-wow-delay=".1s">
 
-          <div class="col-lg-3 col-md-6">
+          <div class="col-lg-3 col-md-6 col-6">
             <div class="process-step active text-center">
               <span class="step-number">01</span>
               <div class="step-icon-wrapper">
@@ -787,7 +787,7 @@
             </div>
           </div>
 
-          <div class="col-lg-3 col-md-6">
+          <div class="col-lg-3 col-md-6 col-6">
             <div class="process-step text-center">
               <span class="step-number">02</span>
               <div class="step-icon-wrapper">
@@ -800,7 +800,7 @@
             </div>
           </div>
 
-          <div class="col-lg-3 col-md-6">
+          <div class="col-lg-3 col-md-6 col-6">
             <div class="process-step text-center">
               <span class="step-number">03</span>
               <div class="step-icon-wrapper">
@@ -813,7 +813,7 @@
             </div>
           </div>
 
-          <div class="col-lg-3 col-md-6">
+          <div class="col-lg-3 col-md-6 col-6">
             <div class="process-step text-center">
               <span class="step-number">04</span>
               <div class="step-icon-wrapper">
@@ -851,7 +851,7 @@
       <div class="container">
         <div class="row align-items-center">
 
-          <div class="col-lg-6 mb-5 mb-lg-0">
+          <div class="col-lg-6 mb-2 mb-md-5 mb-lg-0">
             <div class="section-content">
               <p class="eyebrow-section wow fadeInUp animated" data-wow-delay=".1s">» Why Choose Us</p>
               <div class="faq-title  wow fadeInUp animated" data-wow-delay=".1s">We're Trusted & More <span class="colordhead">Professionals</span></div>

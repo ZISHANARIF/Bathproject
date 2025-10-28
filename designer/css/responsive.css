@@ -673,100 +673,100 @@ main {
 
 @media (max-width: 575.98px) {
 
-    .leadsure{
+    .leadsure,.history-content-wrapper{
         padding: 26px 0;
+    }
+
+    .iti{
+        width: 100%;
     }
 
     .eyebrow-section{
         margin-bottom: 2px;
         font-size: 12px;
     }
-    .aboutfont p,.card-body .leadsurepara,.footer-about p,.feature-card-title,.ntproducts-title,.ntproducts-text,.blog-body105 p,.related-post-item105 .post-excerpt105 {
-        margin-bottom: 5px;
-    }
-    .headingformsection,.main-description,.feature-boxA,.market-area h2{
-        margin-bottom: 10px;
-        margin-top: 5px;
-    }
-    .card-body .leadsurepara{
-        line-height: 1.4;
-    }
-   .map-container-51 {
-    
-    padding-top: 88%;
-}
 
-    .stat-item,.heading-1 {
-        margin-bottom: 0.5rem;
-    }
+ 
+
      .main-btn,.main-btn2,.main-btn3{
-        padding: 7px 9px;
-        font-size: 11px;
+        padding: 6px 8px;
+        font-size: 10px;
         font-weight: 400;
     }
-     .iti{
-        width: 100%;
+    .video-frame,.project-tabs,.process-step
+{
+        margin-bottom: 20px;
     }
-    .form-overlay{
-        padding: 2rem;
+    .section-title{
+        margin-bottom: 30px;
     }
-    
-    .stat-number,.headingformsection,.testimonial-title,.faq-title,.feature-card-title{
+    .info-block {
+    margin-bottom: 15px;
+}
+    .process-step .step-icon-wrapper{
+        height: 75px;
+        width: 75px;
+    }
+    .process-step .step-number{
+        font-size: 50px;
+        top: -9%;
+    }
+
+    .section-title,.history-timeline-swiper .swiper-slide,.partner-heading,.heading-text,.Marektheading{
         font-size: 24px;
     }
-    .testi-container{
-        gap: 10px;
+    .card-body,.blog-card .card-body,.main-content105,.faq-nav-tabs .nav-link.active,.faq-nav-tabs .nav-link{
+        padding: 0.5rem;
     }
-    .card-content,.faq-title,.faqs-area .accordion li a,.faqs-area .accordion li p,.feature-card-content,.custom-accordion-item , .main-content105{
-        padding: 1rem;
+    .faq-nav-tabs .nav-link{
+        margin:0.3rem;
     }
-    .card-body{
-        padding: 5px;
+    .contact-details-wrapper{
+        padding: 20px;
     }
-    .faqs-area .accordion li{
-        margin: 2px 15px 10px 1px;
+ 
+
+    
+    .project-tabs .nav-link{
+        padding: 8px 5px;
     }
-   .sub-footer {
-padding: 1rem 0.2rem 4rem 0.2rem;
-}
+
+    .faq-question{
+        padding: 5px 20px 9px 5px;
+    }
+    .zis3{
+        margin-bottom: 7px;
+    }
+    .enquiry-form-wrapper{
+        margin-top: 1rem;
+    }
+    .footer-bottom{
+        padding: 1rem 0.2rem 4rem 0.2rem;
+    }
+    
+   
 
 
-
-    .leadsureheading,.heading-text,.cta-section .cta-heading01{
+    .leadsureheading,.faq-title,.market-area h2{
         font-size: 18px;
     }
-    .stat-label,.scrollArea p, .scrollArea li,.section-11 .content-box .abthead01,.abtpara01 h2,
-     .abtpara01 h3, .abtpara01 h4,.seo-content61 h2,.seo-content61 h3,.seo-content61 h4,.product-description h1,
-      .product-description h2, .product-description h3,.catrogery-heaading,.blog-body105 h2, .blog-body105 h3,
-       .blog-body105 h4,.custom-accordion-item.active .custom-accordion-question,.privacy-container h1, .privacy-container h2, .privacy-container h3, .privacy-container h4   {
+    .project-tabs .nav-link,.faq-question{
+        font-size: 13px;
+    }
+
+    .zis1,.process-step .step-title,.leadseo h1, .leadseo h2, .leadseo h3, .leadseo h4, .leadseo h5,.leadsuresubheading,.item-number
+    ,.related-post-item105 .post-title105 a,.custom-accordion-item.active .custom-accordion-question,.custom-accordion-question{
         font-size: 15px;
     }
-    .leadsurepara,.scrollArea p, .scrollArea li,.faqs-area .accordion li p,.footer-about p,.footer a,
-    .latest-product-item .product-info,.abtpara01 p, .seo-content61 li, .seo-content61 ul, .seo-content61 p,
-    .ntproducts-text,.product-description p,.blog-body105 p,.related-post-item105 .post-excerpt105,
-    .custom-accordion-item.active .custom-accordion-answer,.privacy-container p, .privacy-container li,
-     .privacy-container ul,.marketcard   {
-        font-size: 12px;
-    }
+
+   .leadseo p, .leadseo ul, .leadseo li,.zis3,.working-process-section .section-description,.blog-card .card-meta,
+   .leadsurepara,.faq-item.active .faq-answer,.zis2,.widget-links .link-item a,.faq-nav-tabs .nav-link.active,.faq-nav-tabs .nav-link,
+   .custom-accordion-item.active .custom-accordion-answer,.colordhead,.marketcard{
+    font-size: 12px;
+   }
 
 
-      .contact-item {
-    flex-direction: row !important;  /* keep icon + text in one row */
-    align-items: center;
-  }
-
-  .contact-icon-box {
-    width: 50px;
-    height: 50px;
-    margin-right: 10px;
-  }
-
-  .contact-details-box {
-    padding: 0.6rem 1rem;
-  }
-   
   
- 
 }
 
 

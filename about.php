@@ -167,7 +167,7 @@
 
 
       <!-- ***********************seo section code************************* -->
- <section class="section-highlight leadsure">
+<section class="section-highlight leadsure">
       <div class="container">
         <div class="row g-2 g-md-3 align-items-start  wow fadeInLeft animated" data-wow-delay=".1s"> <!-- Left Column (Content first now) -->
 
@@ -175,7 +175,7 @@
             <div class="scrollcard h-100"> <img src="https://media.istockphoto.com/id/478782863/photo/power-shower.jpg?s=612x612&w=0&k=20&c=d3tymDsi_2kIO2CsERMHJkfqBYXMh8vZCfALFtOPAB8=" alt="Lorem Ipsum Image" title="Lorem Ipsum Image" class="img-fluid" loading="lazy" decoding="async"> </div>
           </div>
           <div class="col-lg-8 col-md-7 col-12">
-            <div class="feature-copy h-100"> <!-- Hidden checkbox for toggle --> <input type="checkbox" id="read-more-toggle" class="read-more-toggle"> <!-- Content wrapper -->
+            <div class="feature-copy h-100"> <input type="checkbox" id="read-more-toggle" class="read-more-toggle"> <!-- Content wrapper -->
               <div class="seo-content61 leadseo">
                 <h2>Transform Your Bath Space into a Luxury Experience</h2>
                 <p>Discover our premium range of bath products designed to bring style, comfort, and innovation into your everyday routine. From elegant ceiling showers to sleek hand showers and durable health faucets, every product is crafted with precision and modern design. Our collection enhances both functionality and aesthetics, offering a perfect blend of luxury and performance for your bathroom.</p>
@@ -200,13 +200,13 @@
                 <h3>Conclusion</h3>
                 <p>Upgrade your bath space with our exclusive range of ceiling showers, hand showers, and health faucets — crafted to deliver luxury, durability, and performance in every drop.</p>
 
-              </div> <!-- Read more button --> <label for="read-more-toggle" class="read-more-btn"></label>
+              </div><label for="read-more-toggle" class="read-more-btn"></label>
             </div>
-          </div> <!-- Right Column (Image second now) -->
+          </div>
 
         </div>
       </div>
-    </section>
+</section>
 
   </main>
 

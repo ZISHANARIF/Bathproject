@@ -298,7 +298,47 @@
 
 
 
-        <!-- *****************************SEO CONTENT SECTION******************************** -->
+              <!-- ***********************seo section code************************* -->
+<section class="section-highlight leadsure">
+      <div class="container">
+        <div class="row g-2 g-md-3 align-items-start  wow fadeInLeft animated" data-wow-delay=".1s"> <!-- Left Column (Content first now) -->
+
+          <div class="col-lg-4 col-md-5 col-12">
+            <div class="scrollcard h-100"> <img src="https://media.istockphoto.com/id/1400295846/photo/jets-of-clean-water-flowing-in-the-shower-cabin.jpg?s=612x612&w=0&k=20&c=NrfegYfTDWC8TzQbllUvABYo4iGWVKC171lCa4PR_Cw=" alt="Lorem Ipsum Image" title="Lorem Ipsum Image" class="img-fluid" loading="lazy" decoding="async"> </div>
+          </div>
+          <div class="col-lg-8 col-md-7 col-12">
+            <div class="feature-copy h-100"> <input type="checkbox" id="read-more-toggle" class="read-more-toggle"> <!-- Content wrapper -->
+              <div class="seo-content61 leadseo">
+                <h2>Transform Your Bath Space into a Luxury Experience</h2>
+                <p>Discover our premium range of bath products designed to bring style, comfort, and innovation into your everyday routine. From elegant ceiling showers to sleek hand showers and durable health faucets, every product is crafted with precision and modern design. Our collection enhances both functionality and aesthetics, offering a perfect blend of luxury and performance for your bathroom.</p>
+
+                <h2>Innovative Design with Lasting Quality</h2>
+                <p>Each product is built using advanced technology and high-grade materials to ensure long-term durability. Whether you want a relaxing rainfall experience or a focused stream, our ceiling and hand showers deliver flawless water flow and efficient performance.</p>
+                <p>Our bath fittings are designed for easy installation and low maintenance, making them ideal for modern homes and hotels. Every detail is thoughtfully engineered to ensure comfort, hygiene, and sustainability.</p>
+                <p>With our health faucets, you get both hygiene and convenience — featuring ergonomic grips, smooth water pressure, and superior finish that complements any bathroom style.</p>
+
+                <h3>Why Choose Our Bath Products</h3>
+                <p>Our bath collection is not just about looks — it’s about enhancing your daily experience with comfort and efficiency. We combine elegant craftsmanship with user-friendly design for an elevated bathing experience.</p>
+
+                <p>Every product undergoes strict quality checks to guarantee smooth operation, corrosion resistance, and lasting reliability.</p>
+
+                <p>With a focus on innovation and style, our bath products redefine the way you experience relaxation and rejuvenation at home. Whether upgrading or designing new, our collection ensures elegance, functionality, and unmatched comfort.</p>
+                <ul>
+                  <li>Premium materials that ensure long-lasting shine and performance</li>
+                  <li>Water-efficient designs for sustainable usage</li>
+                  <li>Stylish finishes to match every interior theme</li>
+                  <li>Ergonomic designs for maximum comfort and usability</li>
+                </ul>
+                <h3>Conclusion</h3>
+                <p>Upgrade your bath space with our exclusive range of ceiling showers, hand showers, and health faucets — crafted to deliver luxury, durability, and performance in every drop.</p>
+
+              </div><label for="read-more-toggle" class="read-more-btn"></label>
+            </div>
+          </div>
+
+        </div>
+      </div>
+</section>
 
 
       

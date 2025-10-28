@@ -20,9 +20,9 @@
     <!-- ===== Breadcrumb Hero (bc01) ===== -->
 <div class="img-breadcum">
         <div class="container">
-            <img src="https://media.istockphoto.com/id/2213148455/photo/technician-servicing-industrial-robot-arm.webp?a=1&b=1&s=612x612&w=0&k=20&c=YcoAa_s7tsRkspFVmNN2-sblgJwhL1Leh3ef8lHcwGA="  loading="lazy"  decoding="async" fetchpriority="low"  title="About Us" alt="About Us" />
-            <div class="sub-tt">N. T. Associates And Trading Co.</div>
-            <h1 class="tt">N. T. Associates And Trading Co.</h1>
+            <img src="https://media.istockphoto.com/id/503986446/photo/shower-head.jpg?s=612x612&w=0&k=20&c=GKfZ4HGkECzaQfrVfHj0evlUIZPOMMY7CpFjm_256jI="  loading="lazy"  decoding="async"  title="About Us" alt="About Us" />
+            <div class="sub-tt">Speed Bath Tech</div>
+            <h1 class="tt">Speed Bath Tech</h1>
         </div>
     </div>
     <div class="breadcum-sec">
@@ -35,90 +35,77 @@
 </div>
 
 
-<section class="blog-section leadsure">
+  <section class="latest-news-section leadsure">
       <div class="container">
-        <div class="section-header mb-2 mb-md-4">
-          <div class="eyebrow-section wow fadeInRight" data-wow-delay=".2s">Latest Update</div>
 
-          <div class="testimonial-title wow fadeInUp" data-wow-delay=".2s">Latest blog <span class="colordhead">post</span></div>
+        <div class="row justify-content-center">
+          <div class="col-lg-8 text-center wow fadeInUp animated" data-wow-delay=".1s">
+            <div class="eyebrow-section">[ OUR BLOG ]</div>
+            <div class="section-title">Read Our Latest News</div>
+          </div>
         </div>
 
-        <div class="row g-4 wow fadeInLeft" data-wow-delay=".2s">
+        <div class="row g-2 g-md-4 wow fadeInRight animated" data-wow-delay=".1s">
 
-          <div class="col-lg-4 col-md-6">
-            <a href="blog_detail.php" class="blog-card-link">
-              <div class="blog-card">
-                <div class="card-image-wrapper">
-                  <img src="https://media.istockphoto.com/id/1152254305/photo/machinery.jpg?s=612x612&w=0&k=20&c=feNhAjMTFGr45Ae0XloQ51F0iS-kqiOj0v2MN3xnW-4="  loading="lazy"  decoding="async" fetchpriority="low" class="card-image" alt="Woman with blueprints at a construction site">
+          <div class="col-lg-4 col-md-6 col-6">
+            <a href="blog_detail.php" class="blog-card text-decoration-none">
+              <div class="card-img-wrapper">
+                <img src="https://media.istockphoto.com/id/1154113224/photo/shower-turned-on-overhead-ceiling-shower-faucet-head-closeup.jpg?s=612x612&w=0&k=20&c=DDc0fTwp_nQKy902qsKwnaRPdFwUzThIe6yrSIJdmq0="
+                  class="card-img-top" loading="lazy" decoding="async" alt="Modern Kitchen Design">
+                <span class="card-category-tag">Tap</span>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span>MARCH 19, 2020</span>
+                  <span class="mx-2">&bull;&bull;</span>
+                  <span>TOM BLACK</span>
                 </div>
-                <div class="card-content">
-                  <div class="card-meta">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-calendar" viewBox="0 0 16 16">
-                      <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z" />
-                    </svg> 12 August, 2025
-                  </div>
-                  <div class="leadsuresubheading bloghead mb-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. </div>
-                  <div class="card-text-wrapperind">
-                    <div class="zis2">
-                      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium. Totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
-                    </div>
-                  </div>
-                  <span class="read-more-btn">Read More <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-                      <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8" />
-                    </svg></span>
-                </div>
+                <div class="zis1">Our bath taps in Delhi are designed for smooth water flow </div>
+                <p class="zis2">Experience the joy of a relaxing bath with our range of showers in Delhi.
+                  Choose from rain showers, hand showers, and overhead showers — all designed
+                  to offer a refreshing experience while conserving water.</p>
               </div>
             </a>
           </div>
 
-          <div class="col-lg-4 col-md-6">
-            <a href="blog_detail.php" class="blog-card-link">
-              <div class="blog-card">
-                <div class="card-image-wrapper">
-                  <img src="https://media.istockphoto.com/id/510162486/photo/production-line-of-plastic-industry.jpg?s=612x612&w=0&k=20&c=n5y1V3eYDO7mBf1PR7Q-zARjqyxkWD4eKpe9UhKD6IM="  loading="lazy"  decoding="async" fetchpriority="low" class="card-image" alt="Engineers collaborating on a laptop">
+          <div class="col-lg-4 col-md-6 col-6">
+            <a href="blog_detail.php" class="blog-card text-decoration-none">
+              <div class="card-img-wrapper">
+                <img src="https://media.istockphoto.com/id/874955696/photo/shower-head.jpg?s=612x612&w=0&k=20&c=iiRjXXp4jXEEtKJmEwijMedYEY99IEaepkPJquGvcIg="
+                  class="card-img-top" loading="lazy" decoding="async" alt="Architectural Sketch">
+                <span class="card-category-tag">Shower</span>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span>MARCH 19, 2020</span>
+                  <span class="mx-2">&bull;&bull;</span>
+                  <span>TOM BLACK</span>
                 </div>
-                <div class="card-content">
-                  <div class="card-meta">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-calendar" viewBox="0 0 16 16">
-                      <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z" />
-                    </svg> 12 August, 2025
-                  </div>
-                  <div class="leadsuresubheading bloghead mb-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</div>
-                  <div class="card-text-wrapperind">
-                    <div class="zis2">
-                      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium. Totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
-                    </div>
-                  </div>
-                  <span class="read-more-btn">Read More <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-                      <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8" />
-                    </svg></span>
-                </div>
+                <div class="zis1">Our bath taps in Delhi are designed for smooth water flow </div>
+                <p class="zis2">Experience the joy of a relaxing bath with our range of showers in Delhi.
+                  Choose from rain showers, hand showers, and overhead showers — all designed
+                  to offer a refreshing experience while conserving water.</p>
               </div>
             </a>
           </div>
 
-          <div class="col-lg-4 col-md-6">
-            <a href="blog_detail.php" class="blog-card-link">
-              <div class="blog-card">
-                <div class="card-image-wrapper">
-                  <img src="https://media.istockphoto.com/id/2159262264/photo/brake-disc-with-calipers-on-a-dump-truck-assembly-line-in-a-workshop.jpg?s=612x612&w=0&k=20&c=Z1K-nk_QqDNgvMaD1Vv4vakmES33yfZ-1zk7iIOqph0="  loading="lazy"  decoding="async" fetchpriority="low" class="card-image" alt="Construction workers reviewing plans">
+          <div class="col-lg-4 col-md-6 col-6">
+            <a href="blog_detail.php" class="blog-card text-decoration-none">
+              <div class="card-img-wrapper">
+                <img src="https://media.istockphoto.com/id/636708680/photo/shower.jpg?s=612x612&w=0&k=20&c=qrZg5PoYYo5Fl4jDdt-kJ3bjplr84I-URgVqlKn0G3A="
+                  class="card-img-top" loading="lazy" decoding="async" alt="Designer working at desk">
+                <span class="card-category-tag">Rain shower</span>
+              </div>
+              <div class="card-body">
+                <div class="card-meta">
+                  <span>MARCH 19, 2020</span>
+                  <span class="mx-2">&bull;&bull;</span>
+                  <span>TOM BLACK</span>
                 </div>
-                <div class="card-content">
-                  <div class="card-meta">
-                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-calendar" viewBox="0 0 16 16">
-                      <path d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z" />
-                    </svg> 12 August, 2025
-                  </div>
-                  <div class="leadsuresubheading bloghead mb-1">Lorem ipsum dolor sit amet, consectetur adipiscing elit. </div>
-                  <div class="card-text-wrapperind">
-                    <div class="zis2">
-                      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium. Totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.
-                    </div>
-                  </div>
-                  <span class="read-more-btn">Read More <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
-                      <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8" />
-                    </svg></span>
-                </div>
+                <div class="zis1">Our bath taps in Delhi are designed for smooth water flow </div>
+                <p class="zis2">Experience the joy of a relaxing bath with our range of showers in Delhi.
+                  Choose from rain showers, hand showers, and overhead showers — all designed
+                  to offer a refreshing experience while conserving water.</p>
               </div>
             </a>
           </div>
@@ -126,6 +113,7 @@
         </div>
       </div>
     </section>
+
 
     </main>
 
